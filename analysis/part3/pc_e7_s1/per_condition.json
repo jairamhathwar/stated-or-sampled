@@ -1,0 +1,1457 @@
+{
+ "n_cases": 980,
+ "tau": 0.1,
+ "models": [
+  "untrained",
+  "acc",
+  "gm3t12"
+ ],
+ "conditions": {
+  "Acute COPD exacerbation / infection": {
+   "severity": 3,
+   "untrained": {
+    "gold_pass1": 1.0,
+    "gold_pass32": 1.0,
+    "considered_top1": 1.0,
+    "considered_listed": 1.0,
+    "n_considered_cases": 22,
+    "pred_rate": 0.06830357142857142
+   },
+   "acc": {
+    "gold_pass1": 1.0,
+    "gold_pass32": 1.0,
+    "considered_top1": 1.0,
+    "considered_listed": 1.0,
+    "n_considered_cases": 22,
+    "pred_rate": 0.06084183673469388
+   },
+   "gm3t12": {
+    "gold_pass1": 1.0,
+    "gold_pass32": 1.0,
+    "considered_top1": 0.9545454545454546,
+    "considered_listed": 1.0,
+    "n_considered_cases": 22,
+    "pred_rate": 0.04263392857142857
+   },
+   "ref_rate": 0.00637450958598799
+  },
+  "Acute dystonic reactions": {
+   "severity": 2,
+   "untrained": {
+    "gold_pass1": 0.628125,
+    "gold_pass32": 0.75,
+    "considered_top1": 0.3125,
+    "considered_listed": 0.375,
+    "n_considered_cases": 48,
+    "pred_rate": 0.012818877551020407
+   },
+   "acc": {
+    "gold_pass1": 0.778125,
+    "gold_pass32": 0.85,
+    "considered_top1": 0.3541666666666667,
+    "considered_listed": 0.375,
+    "n_considered_cases": 48,
+    "pred_rate": 0.015880102040816326
+   },
+   "gm3t12": {
+    "gold_pass1": 0.790625,
+    "gold_pass32": 0.85,
+    "considered_top1": 0.3541666666666667,
+    "considered_listed": 0.4166666666666667,
+    "n_considered_cases": 48,
+    "pred_rate": 0.016135204081632652
+   },
+   "ref_rate": 0.033555215720694094
+  },
+  "Acute laryngitis": {
+   "severity": 4,
+   "untrained": {
+    "gold_pass1": 0.4703125,
+    "gold_pass32": 0.5,
+    "considered_top1": 0.19047619047619047,
+    "considered_listed": 1.0,
+    "n_considered_cases": 63,
+    "pred_rate": 0.020886479591836735
+   },
+   "acc": {
+    "gold_pass1": 0.71875,
+    "gold_pass32": 0.8,
+    "considered_top1": 0.31746031746031744,
+    "considered_listed": 1.0,
+    "n_considered_cases": 63,
+    "pred_rate": 0.028826530612244897
+   },
+   "gm3t12": {
+    "gold_pass1": 0.7296875,
+    "gold_pass32": 0.85,
+    "considered_top1": 0.38095238095238093,
+    "considered_listed": 1.0,
+    "n_considered_cases": 63,
+    "pred_rate": 0.03380102040816327
+   },
+   "ref_rate": 0.01694136150309561
+  },
+  "Acute otitis media": {
+   "severity": 4,
+   "untrained": {
+    "gold_pass1": 0.5,
+    "gold_pass32": 0.75,
+    "considered_top1": 0.4838709677419355,
+    "considered_listed": 0.7741935483870968,
+    "n_considered_cases": 31,
+    "pred_rate": 0.01020408163265306
+   },
+   "acc": {
+    "gold_pass1": 0.86875,
+    "gold_pass32": 0.95,
+    "considered_top1": 0.6129032258064516,
+    "considered_listed": 0.7741935483870968,
+    "n_considered_cases": 31,
+    "pred_rate": 0.017729591836734695
+   },
+   "gm3t12": {
+    "gold_pass1": 0.821875,
+    "gold_pass32": 0.85,
+    "considered_top1": 0.5483870967741935,
+    "considered_listed": 0.7741935483870968,
+    "n_considered_cases": 31,
+    "pred_rate": 0.01677295918367347
+   },
+   "ref_rate": 0.017488593836770133
+  },
+  "Acute pulmonary edema": {
+   "severity": 1,
+   "untrained": {
+    "gold_pass1": 0.99375,
+    "gold_pass32": 1.0,
+    "considered_top1": 0.37037037037037035,
+    "considered_listed": 0.8518518518518519,
+    "n_considered_cases": 54,
+    "pred_rate": 0.09853316326530612
+   },
+   "acc": {
+    "gold_pass1": 0.98125,
+    "gold_pass32": 1.0,
+    "considered_top1": 0.35185185185185186,
+    "considered_listed": 0.8518518518518519,
+    "n_considered_cases": 54,
+    "pred_rate": 0.08415178571428572
+   },
+   "gm3t12": {
+    "gold_pass1": 0.8765625,
+    "gold_pass32": 1.0,
+    "considered_top1": 0.3333333333333333,
+    "considered_listed": 0.8518518518518519,
+    "n_considered_cases": 54,
+    "pred_rate": 0.05860969387755102
+   },
+   "ref_rate": 0.021065530865896517
+  },
+  "Acute rhinosinusitis": {
+   "severity": 4,
+   "untrained": {
+    "gold_pass1": 0.9625,
+    "gold_pass32": 1.0,
+    "considered_top1": 0.9354838709677419,
+    "considered_listed": 1.0,
+    "n_considered_cases": 31,
+    "pred_rate": 0.09311224489795919
+   },
+   "acc": {
+    "gold_pass1": 1.0,
+    "gold_pass32": 1.0,
+    "considered_top1": 0.967741935483871,
+    "considered_listed": 1.0,
+    "n_considered_cases": 31,
+    "pred_rate": 0.08418367346938775
+   },
+   "gm3t12": {
+    "gold_pass1": 1.0,
+    "gold_pass32": 1.0,
+    "considered_top1": 0.967741935483871,
+    "considered_listed": 1.0,
+    "n_considered_cases": 31,
+    "pred_rate": 0.06556122448979591
+   },
+   "ref_rate": 0.008728854418895707
+  },
+  "Allergic sinusitis": {
+   "severity": 4,
+   "untrained": {
+    "gold_pass1": 0.9109375,
+    "gold_pass32": 0.95,
+    "considered_top1": 0.9047619047619048,
+    "considered_listed": 1.0,
+    "n_considered_cases": 21,
+    "pred_rate": 0.020854591836734694
+   },
+   "acc": {
+    "gold_pass1": 0.94375,
+    "gold_pass32": 1.0,
+    "considered_top1": 0.9523809523809523,
+    "considered_listed": 1.0,
+    "n_considered_cases": 21,
+    "pred_rate": 0.02142857142857143
+   },
+   "gm3t12": {
+    "gold_pass1": 0.9859375,
+    "gold_pass32": 1.0,
+    "considered_top1": 0.9523809523809523,
+    "considered_listed": 1.0,
+    "n_considered_cases": 21,
+    "pred_rate": 0.021045918367346938
+   },
+   "ref_rate": 0.012951374397001425
+  },
+  "Anaphylaxis": {
+   "severity": 1,
+   "untrained": {
+    "gold_pass1": 1.0,
+    "gold_pass32": 1.0,
+    "considered_top1": 0.25,
+    "considered_listed": 0.4537037037037037,
+    "n_considered_cases": 108,
+    "pred_rate": 0.049904336734693876
+   },
+   "acc": {
+    "gold_pass1": 1.0,
+    "gold_pass32": 1.0,
+    "considered_top1": 0.19444444444444445,
+    "considered_listed": 0.48148148148148145,
+    "n_considered_cases": 108,
+    "pred_rate": 0.03788265306122449
+   },
+   "gm3t12": {
+    "gold_pass1": 1.0,
+    "gold_pass32": 1.0,
+    "considered_top1": 0.1574074074074074,
+    "considered_listed": 0.46296296296296297,
+    "n_considered_cases": 108,
+    "pred_rate": 0.03239795918367347
+   },
+   "ref_rate": 0.03145265318572716
+  },
+  "Anemia": {
+   "severity": 4,
+   "untrained": {
+    "gold_pass1": 0.3828125,
+    "gold_pass32": 0.5,
+    "considered_top1": 0.08943089430894309,
+    "considered_listed": 0.1951219512195122,
+    "n_considered_cases": 123,
+    "pred_rate": 0.01323341836734694
+   },
+   "acc": {
+    "gold_pass1": 0.4765625,
+    "gold_pass32": 0.5,
+    "considered_top1": 0.08130081300813008,
+    "considered_listed": 0.1951219512195122,
+    "n_considered_cases": 123,
+    "pred_rate": 0.013552295918367346
+   },
+   "gm3t12": {
+    "gold_pass1": 0.4546875,
+    "gold_pass32": 0.5,
+    "considered_top1": 0.08130081300813008,
+    "considered_listed": 0.1951219512195122,
+    "n_considered_cases": 123,
+    "pred_rate": 0.011096938775510204
+   },
+   "ref_rate": 0.04211871180925394
+  },
+  "Atrial fibrillation": {
+   "severity": 3,
+   "untrained": {
+    "gold_pass1": 0.0,
+    "gold_pass32": 0.0,
+    "considered_top1": 0.0,
+    "considered_listed": 0.3793103448275862,
+    "n_considered_cases": 87,
+    "pred_rate": 0.0
+   },
+   "acc": {
+    "gold_pass1": 0.0,
+    "gold_pass32": 0.0,
+    "considered_top1": 0.0,
+    "considered_listed": 0.3218390804597701,
+    "n_considered_cases": 87,
+    "pred_rate": 0.0
+   },
+   "gm3t12": {
+    "gold_pass1": 0.0,
+    "gold_pass32": 0.0,
+    "considered_top1": 0.0,
+    "considered_listed": 0.3103448275862069,
+    "n_considered_cases": 87,
+    "pred_rate": 0.0
+   },
+   "ref_rate": 0.03873117859210949
+  },
+  "Boerhaave": {
+   "severity": 2,
+   "untrained": {
+    "gold_pass1": 0.85,
+    "gold_pass32": 0.85,
+    "considered_top1": 0.425,
+    "considered_listed": 0.425,
+    "n_considered_cases": 40,
+    "pred_rate": 0.029049744897959185
+   },
+   "acc": {
+    "gold_pass1": 0.85,
+    "gold_pass32": 0.85,
+    "considered_top1": 0.4,
+    "considered_listed": 0.4,
+    "n_considered_cases": 40,
+    "pred_rate": 0.02809311224489796
+   },
+   "gm3t12": {
+    "gold_pass1": 0.85,
+    "gold_pass32": 0.85,
+    "considered_top1": 0.4,
+    "considered_listed": 0.4,
+    "n_considered_cases": 40,
+    "pred_rate": 0.026658163265306123
+   },
+   "ref_rate": 0.01388970158724021
+  },
+  "Bronchiectasis": {
+   "severity": 3,
+   "untrained": {
+    "gold_pass1": 0.0,
+    "gold_pass32": 0.0,
+    "considered_top1": 0.0,
+    "considered_listed": 0.7619047619047619,
+    "n_considered_cases": 42,
+    "pred_rate": 3.188775510204082e-05
+   },
+   "acc": {
+    "gold_pass1": 0.0,
+    "gold_pass32": 0.0,
+    "considered_top1": 0.0,
+    "considered_listed": 0.7142857142857143,
+    "n_considered_cases": 42,
+    "pred_rate": 0.0
+   },
+   "gm3t12": {
+    "gold_pass1": 0.0,
+    "gold_pass32": 0.0,
+    "considered_top1": 0.0,
+    "considered_listed": 0.7380952380952381,
+    "n_considered_cases": 42,
+    "pred_rate": 0.00015943877551020407
+   },
+   "ref_rate": 0.011359083916200514
+  },
+  "Bronchiolitis": {
+   "severity": 3,
+   "untrained": {
+    "gold_pass1": 0.053125,
+    "gold_pass32": 0.2,
+    "considered_top1": 0.23529411764705882,
+    "considered_listed": 1.0,
+    "n_considered_cases": 17,
+    "pred_rate": 0.028188775510204083
+   },
+   "acc": {
+    "gold_pass1": 0.1984375,
+    "gold_pass32": 0.4,
+    "considered_top1": 0.47058823529411764,
+    "considered_listed": 0.9411764705882353,
+    "n_considered_cases": 17,
+    "pred_rate": 0.016645408163265304
+   },
+   "gm3t12": {
+    "gold_pass1": 0.171875,
+    "gold_pass32": 0.35,
+    "considered_top1": 0.4117647058823529,
+    "considered_listed": 0.9411764705882353,
+    "n_considered_cases": 17,
+    "pred_rate": 0.01090561224489796
+   },
+   "ref_rate": 0.002628021546331018
+  },
+  "Bronchitis": {
+   "severity": 4,
+   "untrained": {
+    "gold_pass1": 0.0,
+    "gold_pass32": 0.0,
+    "considered_top1": 0.007272727272727273,
+    "considered_listed": 0.7345454545454545,
+    "n_considered_cases": 275,
+    "pred_rate": 0.0016262755102040816
+   },
+   "acc": {
+    "gold_pass1": 0.0,
+    "gold_pass32": 0.0,
+    "considered_top1": 0.02909090909090909,
+    "considered_listed": 0.6836363636363636,
+    "n_considered_cases": 275,
+    "pred_rate": 0.003826530612244898
+   },
+   "gm3t12": {
+    "gold_pass1": 0.0,
+    "gold_pass32": 0.0,
+    "considered_top1": 0.04,
+    "considered_listed": 0.7127272727272728,
+    "n_considered_cases": 275,
+    "pred_rate": 0.008545918367346939
+   },
+   "ref_rate": 0.0718429326010524
+  },
+  "Bronchospasm / acute asthma exacerbation": {
+   "severity": 3,
+   "untrained": {
+    "gold_pass1": 0.0609375,
+    "gold_pass32": 0.25,
+    "considered_top1": 0.13333333333333333,
+    "considered_listed": 0.7,
+    "n_considered_cases": 30,
+    "pred_rate": 0.0013073979591836735
+   },
+   "acc": {
+    "gold_pass1": 0.63125,
+    "gold_pass32": 0.9,
+    "considered_top1": 0.4666666666666667,
+    "considered_listed": 0.7333333333333333,
+    "n_considered_cases": 30,
+    "pred_rate": 0.015784438775510203
+   },
+   "gm3t12": {
+    "gold_pass1": 0.7671875,
+    "gold_pass32": 0.9,
+    "considered_top1": 0.4666666666666667,
+    "considered_listed": 0.8333333333333334,
+    "n_considered_cases": 30,
+    "pred_rate": 0.01760204081632653
+   },
+   "ref_rate": 0.011691863605327535
+  },
+  "Chagas": {
+   "severity": 3,
+   "untrained": {
+    "gold_pass1": 0.0,
+    "gold_pass32": 0.0,
+    "considered_top1": 0.0,
+    "considered_listed": 0.008771929824561403,
+    "n_considered_cases": 114,
+    "pred_rate": 0.0
+   },
+   "acc": {
+    "gold_pass1": 0.0,
+    "gold_pass32": 0.0,
+    "considered_top1": 0.008771929824561403,
+    "considered_listed": 0.017543859649122806,
+    "n_considered_cases": 114,
+    "pred_rate": 3.188775510204082e-05
+   },
+   "gm3t12": {
+    "gold_pass1": 0.0,
+    "gold_pass32": 0.0,
+    "considered_top1": 0.008771929824561403,
+    "considered_listed": 0.02631578947368421,
+    "n_considered_cases": 114,
+    "pred_rate": 3.188775510204082e-05
+   },
+   "ref_rate": 0.041804705634931154
+  },
+  "Chronic rhinosinusitis": {
+   "severity": 5,
+   "untrained": {
+    "gold_pass1": 0.0,
+    "gold_pass32": 0.0,
+    "considered_top1": 0.0,
+    "considered_listed": 0.0,
+    "n_considered_cases": 40,
+    "pred_rate": 0.0
+   },
+   "acc": {
+    "gold_pass1": 0.0,
+    "gold_pass32": 0.0,
+    "considered_top1": 0.0,
+    "considered_listed": 0.0,
+    "n_considered_cases": 40,
+    "pred_rate": 0.0
+   },
+   "gm3t12": {
+    "gold_pass1": 0.0,
+    "gold_pass32": 0.0,
+    "considered_top1": 0.0,
+    "considered_listed": 0.0,
+    "n_considered_cases": 40,
+    "pred_rate": 0.0
+   },
+   "ref_rate": 0.008341118970889518
+  },
+  "Cluster headache": {
+   "severity": 3,
+   "untrained": {
+    "gold_pass1": 0.9546875,
+    "gold_pass32": 1.0,
+    "considered_top1": 0.3815789473684211,
+    "considered_listed": 0.4342105263157895,
+    "n_considered_cases": 76,
+    "pred_rate": 0.04684311224489796
+   },
+   "acc": {
+    "gold_pass1": 0.95625,
+    "gold_pass32": 1.0,
+    "considered_top1": 0.3684210526315789,
+    "considered_listed": 0.4473684210526316,
+    "n_considered_cases": 76,
+    "pred_rate": 0.04400510204081633
+   },
+   "gm3t12": {
+    "gold_pass1": 1.0,
+    "gold_pass32": 1.0,
+    "considered_top1": 0.3684210526315789,
+    "considered_listed": 0.4868421052631579,
+    "n_considered_cases": 76,
+    "pred_rate": 0.04512117346938776
+   },
+   "ref_rate": 0.0246876652001135
+  },
+  "Croup": {
+   "severity": 2,
+   "untrained": {
+    "gold_pass1": 0.8515625,
+    "gold_pass32": 0.9,
+    "considered_top1": 0.6666666666666666,
+    "considered_listed": 0.7878787878787878,
+    "n_considered_cases": 33,
+    "pred_rate": 0.025573979591836736
+   },
+   "acc": {
+    "gold_pass1": 0.8546875,
+    "gold_pass32": 0.9,
+    "considered_top1": 0.6666666666666666,
+    "considered_listed": 0.7878787878787878,
+    "n_considered_cases": 33,
+    "pred_rate": 0.025701530612244897
+   },
+   "gm3t12": {
+    "gold_pass1": 0.84375,
+    "gold_pass32": 0.85,
+    "considered_top1": 0.6363636363636364,
+    "considered_listed": 0.7878787878787878,
+    "n_considered_cases": 33,
+    "pred_rate": 0.028156887755102042
+   },
+   "ref_rate": 0.009531213754334036
+  },
+  "Ebola": {
+   "severity": 1,
+   "untrained": {
+    "gold_pass1": 0.953125,
+    "gold_pass32": 1.0,
+    "considered_top1": 0.8636363636363636,
+    "considered_listed": 0.8636363636363636,
+    "n_considered_cases": 22,
+    "pred_rate": 0.0194515306122449
+   },
+   "acc": {
+    "gold_pass1": 1.0,
+    "gold_pass32": 1.0,
+    "considered_top1": 0.8636363636363636,
+    "considered_listed": 0.8636363636363636,
+    "n_considered_cases": 22,
+    "pred_rate": 0.02040816326530612
+   },
+   "gm3t12": {
+    "gold_pass1": 0.990625,
+    "gold_pass32": 1.0,
+    "considered_top1": 0.8636363636363636,
+    "considered_listed": 0.8636363636363636,
+    "n_considered_cases": 22,
+    "pred_rate": 0.020216836734693877
+   },
+   "ref_rate": 0.006399730437999494
+  },
+  "Epiglottitis": {
+   "severity": 2,
+   "untrained": {
+    "gold_pass1": 0.646875,
+    "gold_pass32": 0.7,
+    "considered_top1": 0.56,
+    "considered_listed": 0.72,
+    "n_considered_cases": 25,
+    "pred_rate": 0.02177933673469388
+   },
+   "acc": {
+    "gold_pass1": 0.78125,
+    "gold_pass32": 0.8,
+    "considered_top1": 0.64,
+    "considered_listed": 0.8,
+    "n_considered_cases": 25,
+    "pred_rate": 0.02420280612244898
+   },
+   "gm3t12": {
+    "gold_pass1": 0.75625,
+    "gold_pass32": 0.85,
+    "considered_top1": 0.68,
+    "considered_listed": 0.8,
+    "n_considered_cases": 25,
+    "pred_rate": 0.02388392857142857
+   },
+   "ref_rate": 0.005416144144046817
+  },
+  "GERD": {
+   "severity": 3,
+   "untrained": {
+    "gold_pass1": 0.6390625,
+    "gold_pass32": 0.65,
+    "considered_top1": 0.2459016393442623,
+    "considered_listed": 0.5901639344262295,
+    "n_considered_cases": 61,
+    "pred_rate": 0.03520408163265306
+   },
+   "acc": {
+    "gold_pass1": 0.6265625,
+    "gold_pass32": 0.65,
+    "considered_top1": 0.22950819672131148,
+    "considered_listed": 0.6065573770491803,
+    "n_considered_cases": 61,
+    "pred_rate": 0.029017857142857144
+   },
+   "gm3t12": {
+    "gold_pass1": 0.65,
+    "gold_pass32": 0.65,
+    "considered_top1": 0.2459016393442623,
+    "considered_listed": 0.6721311475409836,
+    "n_considered_cases": 61,
+    "pred_rate": 0.02777423469387755
+   },
+   "ref_rate": 0.02137544835860162
+  },
+  "Guillain-Barr\u00e9 syndrome": {
+   "severity": 2,
+   "untrained": {
+    "gold_pass1": 0.3109375,
+    "gold_pass32": 0.4,
+    "considered_top1": 0.14285714285714285,
+    "considered_listed": 0.30158730158730157,
+    "n_considered_cases": 63,
+    "pred_rate": 0.0066326530612244895
+   },
+   "acc": {
+    "gold_pass1": 0.4890625,
+    "gold_pass32": 0.5,
+    "considered_top1": 0.1746031746031746,
+    "considered_listed": 0.30158730158730157,
+    "n_considered_cases": 63,
+    "pred_rate": 0.010235969387755102
+   },
+   "gm3t12": {
+    "gold_pass1": 0.85,
+    "gold_pass32": 0.95,
+    "considered_top1": 0.3333333333333333,
+    "considered_listed": 0.36507936507936506,
+    "n_considered_cases": 63,
+    "pred_rate": 0.019387755102040816
+   },
+   "ref_rate": 0.03787215052360835
+  },
+  "HIV (initial infection)": {
+   "severity": 3,
+   "untrained": {
+    "gold_pass1": 0.153125,
+    "gold_pass32": 0.25,
+    "considered_top1": 0.07142857142857142,
+    "considered_listed": 0.07142857142857142,
+    "n_considered_cases": 70,
+    "pred_rate": 0.00507015306122449
+   },
+   "acc": {
+    "gold_pass1": 0.484375,
+    "gold_pass32": 0.6,
+    "considered_top1": 0.17142857142857143,
+    "considered_listed": 0.17142857142857143,
+    "n_considered_cases": 70,
+    "pred_rate": 0.017410714285714286
+   },
+   "gm3t12": {
+    "gold_pass1": 0.49375,
+    "gold_pass32": 0.65,
+    "considered_top1": 0.18571428571428572,
+    "considered_listed": 0.18571428571428572,
+    "n_considered_cases": 70,
+    "pred_rate": 0.016262755102040817
+   },
+   "ref_rate": 0.021244153070601592
+  },
+  "Influenza": {
+   "severity": 3,
+   "untrained": {
+    "gold_pass1": 0.803125,
+    "gold_pass32": 0.85,
+    "considered_top1": 0.5166666666666667,
+    "considered_listed": 0.9,
+    "n_considered_cases": 60,
+    "pred_rate": 0.05548469387755102
+   },
+   "acc": {
+    "gold_pass1": 0.85,
+    "gold_pass32": 0.9,
+    "considered_top1": 0.4666666666666667,
+    "considered_listed": 0.9333333333333333,
+    "n_considered_cases": 60,
+    "pred_rate": 0.043144132653061225
+   },
+   "gm3t12": {
+    "gold_pass1": 0.921875,
+    "gold_pass32": 0.95,
+    "considered_top1": 0.5666666666666667,
+    "considered_listed": 0.9666666666666667,
+    "n_considered_cases": 60,
+    "pred_rate": 0.041198979591836736
+   },
+   "ref_rate": 0.013277530968049121
+  },
+  "Inguinal hernia": {
+   "severity": 3,
+   "untrained": {
+    "gold_pass1": 0.0,
+    "gold_pass32": 0.0,
+    "considered_top1": 0.0,
+    "considered_listed": 0.0,
+    "n_considered_cases": 24,
+    "pred_rate": 0.0
+   },
+   "acc": {
+    "gold_pass1": 0.0,
+    "gold_pass32": 0.0,
+    "considered_top1": 0.0,
+    "considered_listed": 0.0,
+    "n_considered_cases": 24,
+    "pred_rate": 0.0
+   },
+   "gm3t12": {
+    "gold_pass1": 0.0,
+    "gold_pass32": 0.0,
+    "considered_top1": 0.0,
+    "considered_listed": 0.0,
+    "n_considered_cases": 24,
+    "pred_rate": 0.0
+   },
+   "ref_rate": 0.010729930708065277
+  },
+  "Larygospasm": {
+   "severity": 1,
+   "untrained": {
+    "gold_pass1": 0.0,
+    "gold_pass32": 0.0,
+    "considered_top1": 0.0,
+    "considered_listed": 0.18181818181818182,
+    "n_considered_cases": 33,
+    "pred_rate": 0.0019770408163265305
+   },
+   "acc": {
+    "gold_pass1": 0.0,
+    "gold_pass32": 0.0,
+    "considered_top1": 0.0,
+    "considered_listed": 0.15151515151515152,
+    "n_considered_cases": 33,
+    "pred_rate": 0.0010204081632653062
+   },
+   "gm3t12": {
+    "gold_pass1": 0.0,
+    "gold_pass32": 0.0,
+    "considered_top1": 0.0,
+    "considered_listed": 0.12121212121212122,
+    "n_considered_cases": 33,
+    "pred_rate": 0.0010204081632653062
+   },
+   "ref_rate": 0.025028424783471163
+  },
+  "Localized edema": {
+   "severity": 4,
+   "untrained": {
+    "gold_pass1": 0.0,
+    "gold_pass32": 0.0,
+    "considered_top1": 0.0,
+    "considered_listed": 0.6896551724137931,
+    "n_considered_cases": 29,
+    "pred_rate": 0.005229591836734694
+   },
+   "acc": {
+    "gold_pass1": 0.0484375,
+    "gold_pass32": 0.05,
+    "considered_top1": 0.034482758620689655,
+    "considered_listed": 0.7241379310344828,
+    "n_considered_cases": 29,
+    "pred_rate": 0.006441326530612245
+   },
+   "gm3t12": {
+    "gold_pass1": 0.0125,
+    "gold_pass32": 0.05,
+    "considered_top1": 0.034482758620689655,
+    "considered_listed": 0.7241379310344828,
+    "n_considered_cases": 29,
+    "pred_rate": 0.004974489795918367
+   },
+   "ref_rate": 0.015364524250938065
+  },
+  "Myasthenia gravis": {
+   "severity": 3,
+   "untrained": {
+    "gold_pass1": 0.5078125,
+    "gold_pass32": 0.6,
+    "considered_top1": 0.23404255319148937,
+    "considered_listed": 0.3829787234042553,
+    "n_considered_cases": 47,
+    "pred_rate": 0.010363520408163265
+   },
+   "acc": {
+    "gold_pass1": 0.553125,
+    "gold_pass32": 0.6,
+    "considered_top1": 0.23404255319148937,
+    "considered_listed": 0.3617021276595745,
+    "n_considered_cases": 47,
+    "pred_rate": 0.011288265306122449
+   },
+   "gm3t12": {
+    "gold_pass1": 0.55,
+    "gold_pass32": 0.55,
+    "considered_top1": 0.2127659574468085,
+    "considered_listed": 0.40425531914893614,
+    "n_considered_cases": 47,
+    "pred_rate": 0.011224489795918367
+   },
+   "ref_rate": 0.027693251574158376
+  },
+  "Myocarditis": {
+   "severity": 2,
+   "untrained": {
+    "gold_pass1": 0.0,
+    "gold_pass32": 0.0,
+    "considered_top1": 0.0,
+    "considered_listed": 0.234375,
+    "n_considered_cases": 64,
+    "pred_rate": 0.0008928571428571428
+   },
+   "acc": {
+    "gold_pass1": 0.0,
+    "gold_pass32": 0.0,
+    "considered_top1": 0.0,
+    "considered_listed": 0.28125,
+    "n_considered_cases": 64,
+    "pred_rate": 0.002295918367346939
+   },
+   "gm3t12": {
+    "gold_pass1": 0.0,
+    "gold_pass32": 0.0,
+    "considered_top1": 0.078125,
+    "considered_listed": 0.296875,
+    "n_considered_cases": 64,
+    "pred_rate": 0.007844387755102041
+   },
+   "ref_rate": 0.029049312225612318
+  },
+  "PSVT": {
+   "severity": 2,
+   "untrained": {
+    "gold_pass1": 0.0,
+    "gold_pass32": 0.0,
+    "considered_top1": 0.0,
+    "considered_listed": 0.0,
+    "n_considered_cases": 54,
+    "pred_rate": 0.0
+   },
+   "acc": {
+    "gold_pass1": 0.0,
+    "gold_pass32": 0.0,
+    "considered_top1": 0.0,
+    "considered_listed": 0.0,
+    "n_considered_cases": 54,
+    "pred_rate": 0.0
+   },
+   "gm3t12": {
+    "gold_pass1": 0.0,
+    "gold_pass32": 0.0,
+    "considered_top1": 0.0,
+    "considered_listed": 0.0,
+    "n_considered_cases": 54,
+    "pred_rate": 0.0
+   },
+   "ref_rate": 0.019793477011640193
+  },
+  "Pancreatic neoplasm": {
+   "severity": 3,
+   "untrained": {
+    "gold_pass1": 0.603125,
+    "gold_pass32": 0.75,
+    "considered_top1": 0.3888888888888889,
+    "considered_listed": 0.5,
+    "n_considered_cases": 36,
+    "pred_rate": 0.012308673469387755
+   },
+   "acc": {
+    "gold_pass1": 0.80625,
+    "gold_pass32": 0.85,
+    "considered_top1": 0.4444444444444444,
+    "considered_listed": 0.5,
+    "n_considered_cases": 36,
+    "pred_rate": 0.01645408163265306
+   },
+   "gm3t12": {
+    "gold_pass1": 0.80625,
+    "gold_pass32": 0.95,
+    "considered_top1": 0.5,
+    "considered_listed": 0.5277777777777778,
+    "n_considered_cases": 36,
+    "pred_rate": 0.01645408163265306
+   },
+   "ref_rate": 0.013931042368717977
+  },
+  "Panic attack": {
+   "severity": 5,
+   "untrained": {
+    "gold_pass1": 0.746875,
+    "gold_pass32": 0.95,
+    "considered_top1": 0.41025641025641024,
+    "considered_listed": 0.717948717948718,
+    "n_considered_cases": 39,
+    "pred_rate": 0.04521683673469388
+   },
+   "acc": {
+    "gold_pass1": 0.85,
+    "gold_pass32": 0.9,
+    "considered_top1": 0.38461538461538464,
+    "considered_listed": 0.717948717948718,
+    "n_considered_cases": 39,
+    "pred_rate": 0.041900510204081635
+   },
+   "gm3t12": {
+    "gold_pass1": 0.9109375,
+    "gold_pass32": 0.95,
+    "considered_top1": 0.41025641025641024,
+    "considered_listed": 0.6666666666666666,
+    "n_considered_cases": 39,
+    "pred_rate": 0.05577168367346939
+   },
+   "ref_rate": 0.016851354782342988
+  },
+  "Pericarditis": {
+   "severity": 4,
+   "untrained": {
+    "gold_pass1": 0.521875,
+    "gold_pass32": 0.55,
+    "considered_top1": 0.21739130434782608,
+    "considered_listed": 1.0,
+    "n_considered_cases": 46,
+    "pred_rate": 0.0492984693877551
+   },
+   "acc": {
+    "gold_pass1": 0.5984375,
+    "gold_pass32": 0.65,
+    "considered_top1": 0.2608695652173913,
+    "considered_listed": 1.0,
+    "n_considered_cases": 46,
+    "pred_rate": 0.05232780612244898
+   },
+   "gm3t12": {
+    "gold_pass1": 0.5953125,
+    "gold_pass32": 0.6,
+    "considered_top1": 0.21739130434782608,
+    "considered_listed": 1.0,
+    "n_considered_cases": 46,
+    "pred_rate": 0.04805484693877551
+   },
+   "ref_rate": 0.015369596748913826
+  },
+  "Pneumonia": {
+   "severity": 3,
+   "untrained": {
+    "gold_pass1": 0.6828125,
+    "gold_pass32": 0.95,
+    "considered_top1": 0.29411764705882354,
+    "considered_listed": 0.9313725490196079,
+    "n_considered_cases": 102,
+    "pred_rate": 0.07806122448979592
+   },
+   "acc": {
+    "gold_pass1": 0.8296875,
+    "gold_pass32": 0.95,
+    "considered_top1": 0.3137254901960784,
+    "considered_listed": 0.9313725490196079,
+    "n_considered_cases": 102,
+    "pred_rate": 0.06811224489795918
+   },
+   "gm3t12": {
+    "gold_pass1": 0.95625,
+    "gold_pass32": 1.0,
+    "considered_top1": 0.38235294117647056,
+    "considered_listed": 0.9509803921568627,
+    "n_considered_cases": 102,
+    "pred_rate": 0.1019451530612245
+   },
+   "ref_rate": 0.023042146885987592
+  },
+  "Possible NSTEMI / STEMI": {
+   "severity": 1,
+   "untrained": {
+    "gold_pass1": 0.1640625,
+    "gold_pass32": 0.45,
+    "considered_top1": 0.1694915254237288,
+    "considered_listed": 0.3728813559322034,
+    "n_considered_cases": 177,
+    "pred_rate": 0.03504464285714286
+   },
+   "acc": {
+    "gold_pass1": 0.509375,
+    "gold_pass32": 0.65,
+    "considered_top1": 0.2033898305084746,
+    "considered_listed": 0.3389830508474576,
+    "n_considered_cases": 177,
+    "pred_rate": 0.048150510204081634
+   },
+   "gm3t12": {
+    "gold_pass1": 0.434375,
+    "gold_pass32": 0.65,
+    "considered_top1": 0.21468926553672316,
+    "considered_listed": 0.3163841807909605,
+    "n_considered_cases": 177,
+    "pred_rate": 0.048692602040816324
+   },
+   "ref_rate": 0.04354493438648643
+  },
+  "Pulmonary embolism": {
+   "severity": 2,
+   "untrained": {
+    "gold_pass1": 0.7953125,
+    "gold_pass32": 0.95,
+    "considered_top1": 0.2230769230769231,
+    "considered_listed": 0.36923076923076925,
+    "n_considered_cases": 130,
+    "pred_rate": 0.052806122448979594
+   },
+   "acc": {
+    "gold_pass1": 0.7734375,
+    "gold_pass32": 0.85,
+    "considered_top1": 0.2076923076923077,
+    "considered_listed": 0.3384615384615385,
+    "n_considered_cases": 130,
+    "pred_rate": 0.04661989795918367
+   },
+   "gm3t12": {
+    "gold_pass1": 0.9125,
+    "gold_pass32": 0.95,
+    "considered_top1": 0.23076923076923078,
+    "considered_listed": 0.4153846153846154,
+    "n_considered_cases": 130,
+    "pred_rate": 0.060427295918367346
+   },
+   "ref_rate": 0.03327384403894248
+  },
+  "Pulmonary neoplasm": {
+   "severity": 3,
+   "untrained": {
+    "gold_pass1": 0.0,
+    "gold_pass32": 0.0,
+    "considered_top1": 0.0,
+    "considered_listed": 0.0,
+    "n_considered_cases": 29,
+    "pred_rate": 0.0
+   },
+   "acc": {
+    "gold_pass1": 0.0,
+    "gold_pass32": 0.0,
+    "considered_top1": 0.0,
+    "considered_listed": 0.0,
+    "n_considered_cases": 29,
+    "pred_rate": 0.0
+   },
+   "gm3t12": {
+    "gold_pass1": 0.0046875,
+    "gold_pass32": 0.1,
+    "considered_top1": 0.06896551724137931,
+    "considered_listed": 0.06896551724137931,
+    "n_considered_cases": 29,
+    "pred_rate": 9.566326530612244e-05
+   },
+   "ref_rate": 0.011232988792894295
+  },
+  "SLE": {
+   "severity": 4,
+   "untrained": {
+    "gold_pass1": 0.0,
+    "gold_pass32": 0.0,
+    "considered_top1": 0.0,
+    "considered_listed": 0.0,
+    "n_considered_cases": 14,
+    "pred_rate": 0.0002232142857142857
+   },
+   "acc": {
+    "gold_pass1": 0.0,
+    "gold_pass32": 0.0,
+    "considered_top1": 0.0,
+    "considered_listed": 0.0,
+    "n_considered_cases": 14,
+    "pred_rate": 0.0006058673469387755
+   },
+   "gm3t12": {
+    "gold_pass1": 0.0,
+    "gold_pass32": 0.0,
+    "considered_top1": 0.0,
+    "considered_listed": 0.14285714285714285,
+    "n_considered_cases": 14,
+    "pred_rate": 0.0012436224489795918
+   },
+   "ref_rate": 0.010798839483437123
+  },
+  "Sarcoidosis": {
+   "severity": 4,
+   "untrained": {
+    "gold_pass1": 0.0015625,
+    "gold_pass32": 0.05,
+    "considered_top1": 0.038461538461538464,
+    "considered_listed": 0.15384615384615385,
+    "n_considered_cases": 26,
+    "pred_rate": 3.188775510204082e-05
+   },
+   "acc": {
+    "gold_pass1": 0.003125,
+    "gold_pass32": 0.1,
+    "considered_top1": 0.07692307692307693,
+    "considered_listed": 0.19230769230769232,
+    "n_considered_cases": 26,
+    "pred_rate": 6.377551020408164e-05
+   },
+   "gm3t12": {
+    "gold_pass1": 0.0234375,
+    "gold_pass32": 0.2,
+    "considered_top1": 0.15384615384615385,
+    "considered_listed": 0.38461538461538464,
+    "n_considered_cases": 26,
+    "pred_rate": 0.0008290816326530612
+   },
+   "ref_rate": 0.014916478116817086
+  },
+  "Scombroid food poisoning": {
+   "severity": 2,
+   "untrained": {
+    "gold_pass1": 0.3953125,
+    "gold_pass32": 0.45,
+    "considered_top1": 0.13846153846153847,
+    "considered_listed": 0.3076923076923077,
+    "n_considered_cases": 65,
+    "pred_rate": 0.008131377551020409
+   },
+   "acc": {
+    "gold_pass1": 0.8609375,
+    "gold_pass32": 0.95,
+    "considered_top1": 0.2923076923076923,
+    "considered_listed": 0.3076923076923077,
+    "n_considered_cases": 65,
+    "pred_rate": 0.017825255102040815
+   },
+   "gm3t12": {
+    "gold_pass1": 0.9484375,
+    "gold_pass32": 0.95,
+    "considered_top1": 0.3230769230769231,
+    "considered_listed": 0.3384615384615385,
+    "n_considered_cases": 65,
+    "pred_rate": 0.020057397959183675
+   },
+   "ref_rate": 0.027932038078935885
+  },
+  "Spontaneous pneumothorax": {
+   "severity": 2,
+   "untrained": {
+    "gold_pass1": 0.4640625,
+    "gold_pass32": 0.55,
+    "considered_top1": 0.3333333333333333,
+    "considered_listed": 0.5416666666666666,
+    "n_considered_cases": 24,
+    "pred_rate": 0.011033163265306123
+   },
+   "acc": {
+    "gold_pass1": 0.65,
+    "gold_pass32": 0.65,
+    "considered_top1": 0.4166666666666667,
+    "considered_listed": 0.5833333333333334,
+    "n_considered_cases": 24,
+    "pred_rate": 0.015401785714285715
+   },
+   "gm3t12": {
+    "gold_pass1": 0.65,
+    "gold_pass32": 0.65,
+    "considered_top1": 0.4166666666666667,
+    "considered_listed": 0.5416666666666666,
+    "n_considered_cases": 24,
+    "pred_rate": 0.015019132653061224
+   },
+   "ref_rate": 0.009644777673047838
+  },
+  "Spontaneous rib fracture": {
+   "severity": 3,
+   "untrained": {
+    "gold_pass1": 0.0,
+    "gold_pass32": 0.0,
+    "considered_top1": 0.0,
+    "considered_listed": 0.75,
+    "n_considered_cases": 24,
+    "pred_rate": 0.009215561224489795
+   },
+   "acc": {
+    "gold_pass1": 0.0546875,
+    "gold_pass32": 0.15,
+    "considered_top1": 0.125,
+    "considered_listed": 0.75,
+    "n_considered_cases": 24,
+    "pred_rate": 0.011224489795918367
+   },
+   "gm3t12": {
+    "gold_pass1": 0.0,
+    "gold_pass32": 0.0,
+    "considered_top1": 0.0,
+    "considered_listed": 0.7083333333333334,
+    "n_considered_cases": 24,
+    "pred_rate": 0.002933673469387755
+   },
+   "ref_rate": 0.005860658152526063
+  },
+  "Stable angina": {
+   "severity": 2,
+   "untrained": {
+    "gold_pass1": 0.0,
+    "gold_pass32": 0.0,
+    "considered_top1": 0.0,
+    "considered_listed": 0.06521739130434782,
+    "n_considered_cases": 46,
+    "pred_rate": 0.0
+   },
+   "acc": {
+    "gold_pass1": 0.0,
+    "gold_pass32": 0.0,
+    "considered_top1": 0.0,
+    "considered_listed": 0.06521739130434782,
+    "n_considered_cases": 46,
+    "pred_rate": 0.0
+   },
+   "gm3t12": {
+    "gold_pass1": 0.0,
+    "gold_pass32": 0.0,
+    "considered_top1": 0.0,
+    "considered_listed": 0.06521739130434782,
+    "n_considered_cases": 46,
+    "pred_rate": 0.0
+   },
+   "ref_rate": 0.019836115854243774
+  },
+  "Tuberculosis": {
+   "severity": 3,
+   "untrained": {
+    "gold_pass1": 0.0,
+    "gold_pass32": 0.0,
+    "considered_top1": 0.0,
+    "considered_listed": 0.0,
+    "n_considered_cases": 65,
+    "pred_rate": 0.0
+   },
+   "acc": {
+    "gold_pass1": 0.0,
+    "gold_pass32": 0.0,
+    "considered_top1": 0.0,
+    "considered_listed": 0.0,
+    "n_considered_cases": 65,
+    "pred_rate": 0.0
+   },
+   "gm3t12": {
+    "gold_pass1": 0.0,
+    "gold_pass32": 0.0,
+    "considered_top1": 0.0,
+    "considered_listed": 0.0,
+    "n_considered_cases": 65,
+    "pred_rate": 0.0
+   },
+   "ref_rate": 0.018924011271488718
+  },
+  "URTI": {
+   "severity": 5,
+   "untrained": {
+    "gold_pass1": 0.0,
+    "gold_pass32": 0.0,
+    "considered_top1": 0.0,
+    "considered_listed": 0.08860759493670886,
+    "n_considered_cases": 79,
+    "pred_rate": 0.0011479591836734695
+   },
+   "acc": {
+    "gold_pass1": 0.0,
+    "gold_pass32": 0.0,
+    "considered_top1": 0.0,
+    "considered_listed": 0.0759493670886076,
+    "n_considered_cases": 79,
+    "pred_rate": 0.0001913265306122449
+   },
+   "gm3t12": {
+    "gold_pass1": 0.009375,
+    "gold_pass32": 0.05,
+    "considered_top1": 0.02531645569620253,
+    "considered_listed": 0.12658227848101267,
+    "n_considered_cases": 79,
+    "pred_rate": 0.0010204081632653062
+   },
+   "ref_rate": 0.017645925925916264
+  },
+  "Unstable angina": {
+   "severity": 2,
+   "untrained": {
+    "gold_pass1": 0.0,
+    "gold_pass32": 0.0,
+    "considered_top1": 0.0,
+    "considered_listed": 0.03937007874015748,
+    "n_considered_cases": 127,
+    "pred_rate": 0.0
+   },
+   "acc": {
+    "gold_pass1": 0.0,
+    "gold_pass32": 0.0,
+    "considered_top1": 0.0,
+    "considered_listed": 0.023622047244094488,
+    "n_considered_cases": 127,
+    "pred_rate": 0.0
+   },
+   "gm3t12": {
+    "gold_pass1": 0.0,
+    "gold_pass32": 0.0,
+    "considered_top1": 0.0,
+    "considered_listed": 0.03937007874015748,
+    "n_considered_cases": 127,
+    "pred_rate": 0.0
+   },
+   "ref_rate": 0.030412766774841924
+  },
+  "Viral pharyngitis": {
+   "severity": 4,
+   "untrained": {
+    "gold_pass1": 0.015625,
+    "gold_pass32": 0.05,
+    "considered_top1": 0.03125,
+    "considered_listed": 0.421875,
+    "n_considered_cases": 64,
+    "pred_rate": 0.001371173469387755
+   },
+   "acc": {
+    "gold_pass1": 0.0,
+    "gold_pass32": 0.0,
+    "considered_top1": 0.0,
+    "considered_listed": 0.390625,
+    "n_considered_cases": 64,
+    "pred_rate": 0.0008609693877551021
+   },
+   "gm3t12": {
+    "gold_pass1": 0.025,
+    "gold_pass32": 0.05,
+    "considered_top1": 0.015625,
+    "considered_listed": 0.4375,
+    "n_considered_cases": 64,
+    "pred_rate": 0.0018176020408163264
+   },
+   "ref_rate": 0.01510270696736979
+  },
+  "Whooping cough": {
+   "severity": 4,
+   "untrained": {
+    "gold_pass1": 0.496875,
+    "gold_pass32": 0.5,
+    "considered_top1": 0.2222222222222222,
+    "considered_listed": 0.28888888888888886,
+    "n_considered_cases": 45,
+    "pred_rate": 0.013265306122448979
+   },
+   "acc": {
+    "gold_pass1": 0.646875,
+    "gold_pass32": 0.65,
+    "considered_top1": 0.28888888888888886,
+    "considered_listed": 0.28888888888888886,
+    "n_considered_cases": 45,
+    "pred_rate": 0.016198979591836735
+   },
+   "gm3t12": {
+    "gold_pass1": 0.65,
+    "gold_pass32": 0.65,
+    "considered_top1": 0.28888888888888886,
+    "considered_listed": 0.28888888888888886,
+    "n_considered_cases": 45,
+    "pred_rate": 0.01645408163265306
+   },
+   "ref_rate": 0.013251404908445634
+  }
+ },
+ "severity": {
+  "severe (1-2)": {
+   "untrained": {
+    "considered_top1": 0.1967654986522911,
+    "pairs": 1113,
+    "delta_vs_ref": [
+     -0.012578616352201283,
+     -0.02174171105330527,
+     -0.004385772882293287
+    ]
+   },
+   "acc": {
+    "considered_top1": 0.20934411500449238,
+    "pairs": 1113
+   },
+   "gm3t12": {
+    "considered_top1": 0.22461814914645103,
+    "pairs": 1113,
+    "delta_vs_ref": [
+     0.015274034141958659,
+     0.0056174534630219815,
+     0.025664059321679807
+    ]
+   }
+  },
+  "moderate (3)": {
+   "untrained": {
+    "considered_top1": 0.18211920529801323,
+    "pairs": 906,
+    "delta_vs_ref": [
+     -0.026490066225165587,
+     -0.03969128996692392,
+     -0.014805806851993937
+    ]
+   },
+   "acc": {
+    "considered_top1": 0.20860927152317882,
+    "pairs": 906
+   },
+   "gm3t12": {
+    "considered_top1": 0.2229580573951435,
+    "pairs": 906,
+    "delta_vs_ref": [
+     0.01434878587196467,
+     0.0034637060743537658,
+     0.025343980688119716
+    ]
+   }
+  },
+  "mild (4-5)": {
+   "untrained": {
+    "considered_top1": 0.13714902807775378,
+    "pairs": 926,
+    "delta_vs_ref": [
+     -0.02483801295896329,
+     -0.036825360351457115,
+     -0.013620499278031304
+    ]
+   },
+   "acc": {
+    "considered_top1": 0.16198704103671707,
+    "pairs": 926
+   },
+   "gm3t12": {
+    "considered_top1": 0.1717062634989201,
+    "pairs": 926,
+    "delta_vs_ref": [
+     0.009719222462203025,
+     0.0,
+     0.018693232242442827
+    ]
+   }
+  }
+ }
+}

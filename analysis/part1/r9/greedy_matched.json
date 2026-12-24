@@ -1,0 +1,1398 @@
+{
+ "models": {
+  "greedy/qwen3-8b-base": {
+   "top1": 0.47088866189989786,
+   "rec3": 0.5444330949948928,
+   "rec5": 0.5628192032686414,
+   "tv_list": 0.7886341346247927,
+   "cond_tv": 0.5232219859963455,
+   "sev_named": 0.30666069295101556,
+   "sev_named_full": 0.30666069295101556,
+   "unwarranted": 1.0561797752808988,
+   "unwarranted_full": 1.0561797752808988,
+   "len": 4.973442288049029,
+   "len_full": 4.973442288049029,
+   "valid_rate": 0.9989795918367347,
+   "severe_inclusion": {
+    "Acute dystonic reactions": 0.09699769053117784,
+    "Acute pulmonary edema": 0.7510204081632653,
+    "Anaphylaxis": 0.07758620689655173,
+    "Boerhaave": 0.0,
+    "Croup": 0.25862068965517243,
+    "Ebola": 0.5128205128205128,
+    "Epiglottitis": 0.0,
+    "Guillain-Barr\u00e9 syndrome": 0.09443099273607748,
+    "Larygospasm": 0.0,
+    "Myocarditis": 0.04087193460490463,
+    "PSVT": 0.046875,
+    "Possible NSTEMI / STEMI": 0.17737789203084833,
+    "Pulmonary embolism": 0.19148936170212766,
+    "Scombroid food poisoning": 0.07751937984496124,
+    "Spontaneous pneumothorax": 0.1322314049586777,
+    "Stable angina": 0.16853932584269662,
+    "Unstable angina": 0.22727272727272727
+   }
+  },
+  "greedy_fs/qwen3-8b": {
+   "top1": 0.6071428571428571,
+   "rec3": 0.7785714285714286,
+   "rec5": 0.823469387755102,
+   "tv_list": 0.6810047419659025,
+   "cond_tv": 0.4188048440983086,
+   "sev_named": 0.4329159212880143,
+   "sev_named_full": 0.4329159212880143,
+   "unwarranted": 0.8979591836734694,
+   "unwarranted_full": 0.8979591836734694,
+   "len": 4.955102040816326,
+   "len_full": 4.955102040816326,
+   "valid_rate": 1.0,
+   "severe_inclusion": {
+    "Acute dystonic reactions": 0.07621247113163972,
+    "Acute pulmonary edema": 0.5306122448979592,
+    "Anaphylaxis": 0.2722063037249284,
+    "Boerhaave": 0.20869565217391303,
+    "Croup": 0.3793103448275862,
+    "Ebola": 0.5128205128205128,
+    "Epiglottitis": 0.42,
+    "Guillain-Barr\u00e9 syndrome": 0.10653753026634383,
+    "Larygospasm": 0.08064516129032258,
+    "Myocarditis": 0.10626702997275204,
+    "PSVT": 0.153125,
+    "Possible NSTEMI / STEMI": 0.2390745501285347,
+    "Pulmonary embolism": 0.43465045592705165,
+    "Scombroid food poisoning": 0.05412371134020619,
+    "Spontaneous pneumothorax": 0.2727272727272727,
+    "Stable angina": 0.033582089552238806,
+    "Unstable angina": 0.21602787456445993
+   }
+  },
+  "greedy_rf/qwen3-8b-base": {
+   "top1": 0.44979508196721313,
+   "rec3": 0.5747950819672131,
+   "rec5": 0.5881147540983607,
+   "tv_list": 0.7777700894275215,
+   "cond_tv": 0.49069924680630084,
+   "sev_named": 0.3084084084084084,
+   "sev_named_full": 0.3084084084084084,
+   "unwarranted": 1.0645491803278688,
+   "unwarranted_full": 1.0645491803278688,
+   "len": 4.973360655737705,
+   "len_full": 4.973360655737705,
+   "valid_rate": 0.9959183673469387,
+   "severe_inclusion": {
+    "Acute dystonic reactions": 0.09699769053117784,
+    "Acute pulmonary edema": 0.7836734693877551,
+    "Anaphylaxis": 0.11560693641618497,
+    "Boerhaave": 0.0,
+    "Croup": 0.22413793103448276,
+    "Ebola": 0.5128205128205128,
+    "Epiglottitis": 0.02,
+    "Guillain-Barr\u00e9 syndrome": 0.06779661016949153,
+    "Larygospasm": 0.0,
+    "Myocarditis": 0.0,
+    "PSVT": 0.05,
+    "Possible NSTEMI / STEMI": 0.17268041237113402,
+    "Pulmonary embolism": 0.4012158054711246,
+    "Scombroid food poisoning": 0.02077922077922078,
+    "Spontaneous pneumothorax": 0.12396694214876033,
+    "Stable angina": 0.0,
+    "Unstable angina": 0.17132867132867133
+   }
+  },
+  "greedy/qwen3-8b": {
+   "top1": 0.5581632653061225,
+   "rec3": 0.7397959183673469,
+   "rec5": 0.8051020408163265,
+   "tv_list": 0.7005481127080166,
+   "cond_tv": 0.4237097435593907,
+   "sev_named": 0.43282647584973166,
+   "sev_named_full": 0.43282647584973166,
+   "unwarranted": 1.0448979591836736,
+   "unwarranted_full": 1.0448979591836736,
+   "len": 4.985714285714286,
+   "len_full": 4.985714285714286,
+   "valid_rate": 1.0,
+   "severe_inclusion": {
+    "Acute dystonic reactions": 0.046189376443418015,
+    "Acute pulmonary edema": 0.5959183673469388,
+    "Anaphylaxis": 0.22636103151862463,
+    "Boerhaave": 0.12173913043478261,
+    "Croup": 0.3103448275862069,
+    "Ebola": 0.5128205128205128,
+    "Epiglottitis": 0.34,
+    "Guillain-Barr\u00e9 syndrome": 0.07263922518159806,
+    "Larygospasm": 0.0,
+    "Myocarditis": 0.0681198910081744,
+    "PSVT": 0.040625,
+    "Possible NSTEMI / STEMI": 0.37017994858611825,
+    "Pulmonary embolism": 0.6534954407294833,
+    "Scombroid food poisoning": 0.05154639175257732,
+    "Spontaneous pneumothorax": 0.24793388429752067,
+    "Stable angina": 0.0,
+    "Unstable angina": 0.37630662020905925
+   }
+  },
+  "greedy/qwen25-7b-base": {
+   "top1": 0.4369230769230769,
+   "rec3": 0.5384615384615384,
+   "rec5": 0.5753846153846154,
+   "tv_list": 0.7765367946586249,
+   "cond_tv": 0.49514770224022253,
+   "sev_named": 0.3357357357357357,
+   "sev_named_full": 0.3357357357357357,
+   "unwarranted": 1.278974358974359,
+   "unwarranted_full": 1.278974358974359,
+   "len": 4.668717948717949,
+   "len_full": 4.668717948717949,
+   "valid_rate": 0.9948979591836735,
+   "severe_inclusion": {
+    "Acute dystonic reactions": 0.3697674418604651,
+    "Acute pulmonary edema": 0.3045267489711934,
+    "Anaphylaxis": 0.09248554913294797,
+    "Boerhaave": 0.0,
+    "Croup": 0.27586206896551724,
+    "Ebola": 0.5641025641025641,
+    "Epiglottitis": 0.0,
+    "Guillain-Barr\u00e9 syndrome": 0.12254901960784313,
+    "Larygospasm": 0.0,
+    "Myocarditis": 0.11475409836065574,
+    "PSVT": 0.10094637223974763,
+    "Possible NSTEMI / STEMI": 0.16279069767441862,
+    "Pulmonary embolism": 0.2116564417177914,
+    "Scombroid food poisoning": 0.11688311688311688,
+    "Spontaneous pneumothorax": 0.43333333333333335,
+    "Stable angina": 0.22846441947565543,
+    "Unstable angina": 0.20279720279720279
+   }
+  },
+  "greedy_fs/qwen25-7b-it": {
+   "top1": 0.45816326530612245,
+   "rec3": 0.6887755102040817,
+   "rec5": 0.7775510204081633,
+   "tv_list": 0.7027663086668874,
+   "cond_tv": 0.45425641977443304,
+   "sev_named": 0.4273703041144901,
+   "sev_named_full": 0.4273703041144901,
+   "unwarranted": 0.7744897959183673,
+   "unwarranted_full": 0.7744897959183673,
+   "len": 4.871428571428571,
+   "len_full": 4.871428571428571,
+   "valid_rate": 1.0,
+   "severe_inclusion": {
+    "Acute dystonic reactions": 0.18475750577367206,
+    "Acute pulmonary edema": 0.2816326530612245,
+    "Anaphylaxis": 0.22922636103151864,
+    "Boerhaave": 0.16521739130434782,
+    "Croup": 0.29310344827586204,
+    "Ebola": 0.5128205128205128,
+    "Epiglottitis": 0.24,
+    "Guillain-Barr\u00e9 syndrome": 0.09443099273607748,
+    "Larygospasm": 0.14516129032258066,
+    "Myocarditis": 0.02997275204359673,
+    "PSVT": 0.13125,
+    "Possible NSTEMI / STEMI": 0.37017994858611825,
+    "Pulmonary embolism": 0.3951367781155015,
+    "Scombroid food poisoning": 0.04896907216494845,
+    "Spontaneous pneumothorax": 0.15702479338842976,
+    "Stable angina": 0.048507462686567165,
+    "Unstable angina": 0.2229965156794425
+   }
+  },
+  "greedy_rf/qwen25-7b-base": {
+   "top1": 0.4198161389172625,
+   "rec3": 0.5444330949948928,
+   "rec5": 0.5617977528089888,
+   "tv_list": 0.790784008579552,
+   "cond_tv": 0.5292381509516922,
+   "sev_named": 0.3277180406212664,
+   "sev_named_full": 0.3277180406212664,
+   "unwarranted": 1.3248212461695608,
+   "unwarranted_full": 1.3248212461695608,
+   "len": 4.955056179775281,
+   "len_full": 4.955056179775281,
+   "valid_rate": 0.9989795918367347,
+   "severe_inclusion": {
+    "Acute dystonic reactions": 0.3279445727482679,
+    "Acute pulmonary edema": 0.3795918367346939,
+    "Anaphylaxis": 0.12320916905444126,
+    "Boerhaave": 0.0,
+    "Croup": 0.1896551724137931,
+    "Ebola": 0.5384615384615384,
+    "Epiglottitis": 0.0,
+    "Guillain-Barr\u00e9 syndrome": 0.06553398058252427,
+    "Larygospasm": 0.0,
+    "Myocarditis": 0.07084468664850137,
+    "PSVT": 0.159375,
+    "Possible NSTEMI / STEMI": 0.14910025706940874,
+    "Pulmonary embolism": 0.3525835866261398,
+    "Scombroid food poisoning": 0.05670103092783505,
+    "Spontaneous pneumothorax": 0.34710743801652894,
+    "Stable angina": 0.007462686567164179,
+    "Unstable angina": 0.1916376306620209
+   }
+  },
+  "greedy/qwen25-7b-it": {
+   "top1": 0.4959183673469388,
+   "rec3": 0.6663265306122449,
+   "rec5": 0.7448979591836735,
+   "tv_list": 0.7160311071470579,
+   "cond_tv": 0.4577150140039433,
+   "sev_named": 0.4459451401311867,
+   "sev_named_full": 0.4459451401311867,
+   "unwarranted": 1.5714285714285714,
+   "unwarranted_full": 1.5714285714285714,
+   "len": 4.889795918367347,
+   "len_full": 4.889795918367347,
+   "valid_rate": 1.0,
+   "severe_inclusion": {
+    "Acute dystonic reactions": 0.2517321016166282,
+    "Acute pulmonary edema": 0.6816326530612244,
+    "Anaphylaxis": 0.2836676217765043,
+    "Boerhaave": 0.12173913043478261,
+    "Croup": 0.3275862068965517,
+    "Ebola": 0.5128205128205128,
+    "Epiglottitis": 0.02,
+    "Guillain-Barr\u00e9 syndrome": 0.06779661016949153,
+    "Larygospasm": 0.0,
+    "Myocarditis": 0.07629427792915532,
+    "PSVT": 0.00625,
+    "Possible NSTEMI / STEMI": 0.506426735218509,
+    "Pulmonary embolism": 0.541033434650456,
+    "Scombroid food poisoning": 0.07216494845360824,
+    "Spontaneous pneumothorax": 0.628099173553719,
+    "Stable angina": 0.07835820895522388,
+    "Unstable angina": 0.11846689895470383
+   }
+  },
+  "greedy/qwen25-32b-base": {
+   "top1": 0.7122448979591837,
+   "rec3": 0.8469387755102041,
+   "rec5": 0.8806122448979592,
+   "tv_list": 0.707487070518731,
+   "cond_tv": 0.4686330445255164,
+   "sev_named": 0.410912343470483,
+   "sev_named_full": 0.410912343470483,
+   "unwarranted": 0.9010204081632653,
+   "unwarranted_full": 0.9010204081632653,
+   "len": 4.875510204081633,
+   "len_full": 4.875510204081633,
+   "valid_rate": 1.0,
+   "severe_inclusion": {
+    "Acute dystonic reactions": 0.04387990762124711,
+    "Acute pulmonary edema": 0.6285714285714286,
+    "Anaphylaxis": 0.13753581661891118,
+    "Boerhaave": 0.17391304347826086,
+    "Croup": 0.6896551724137931,
+    "Ebola": 0.5128205128205128,
+    "Epiglottitis": 0.38,
+    "Guillain-Barr\u00e9 syndrome": 0.09685230024213075,
+    "Larygospasm": 0.43548387096774194,
+    "Myocarditis": 0.06267029972752043,
+    "PSVT": 0.0875,
+    "Possible NSTEMI / STEMI": 0.17223650385604114,
+    "Pulmonary embolism": 0.23404255319148937,
+    "Scombroid food poisoning": 0.08762886597938144,
+    "Spontaneous pneumothorax": 0.32231404958677684,
+    "Stable angina": 0.19402985074626866,
+    "Unstable angina": 0.21602787456445993
+   }
+  },
+  "greedy_fs/qwen25-32b-it": {
+   "top1": 0.6642857142857143,
+   "rec3": 0.8448979591836735,
+   "rec5": 0.8836734693877552,
+   "tv_list": 0.6530563699920167,
+   "cond_tv": 0.4143016234623685,
+   "sev_named": 0.4691115086463924,
+   "sev_named_full": 0.4691115086463924,
+   "unwarranted": 0.7193877551020408,
+   "unwarranted_full": 0.7193877551020408,
+   "len": 4.905102040816327,
+   "len_full": 4.905102040816327,
+   "valid_rate": 1.0,
+   "severe_inclusion": {
+    "Acute dystonic reactions": 0.046189376443418015,
+    "Acute pulmonary edema": 0.5102040816326531,
+    "Anaphylaxis": 0.14613180515759314,
+    "Boerhaave": 0.16521739130434782,
+    "Croup": 0.5172413793103449,
+    "Ebola": 0.5128205128205128,
+    "Epiglottitis": 0.46,
+    "Guillain-Barr\u00e9 syndrome": 0.09443099273607748,
+    "Larygospasm": 0.16129032258064516,
+    "Myocarditis": 0.0653950953678474,
+    "PSVT": 0.2375,
+    "Possible NSTEMI / STEMI": 0.34190231362467866,
+    "Pulmonary embolism": 0.3252279635258359,
+    "Scombroid food poisoning": 0.059278350515463915,
+    "Spontaneous pneumothorax": 0.3884297520661157,
+    "Stable angina": 0.1044776119402985,
+    "Unstable angina": 0.2961672473867596
+   }
+  },
+  "greedy_rf/qwen25-32b-base": {
+   "top1": 0.6857142857142857,
+   "rec3": 0.8204081632653061,
+   "rec5": 0.8520408163265306,
+   "tv_list": 0.7109915372011026,
+   "cond_tv": 0.4522836770135767,
+   "sev_named": 0.4262373285629099,
+   "sev_named_full": 0.4262373285629099,
+   "unwarranted": 1.0377551020408162,
+   "unwarranted_full": 1.0377551020408162,
+   "len": 4.985714285714286,
+   "len_full": 4.985714285714286,
+   "valid_rate": 1.0,
+   "severe_inclusion": {
+    "Acute dystonic reactions": 0.04387990762124711,
+    "Acute pulmonary edema": 0.6571428571428571,
+    "Anaphylaxis": 0.1518624641833811,
+    "Boerhaave": 0.19130434782608696,
+    "Croup": 0.6206896551724138,
+    "Ebola": 0.5641025641025641,
+    "Epiglottitis": 0.36,
+    "Guillain-Barr\u00e9 syndrome": 0.07990314769975787,
+    "Larygospasm": 0.0967741935483871,
+    "Myocarditis": 0.04087193460490463,
+    "PSVT": 0.1,
+    "Possible NSTEMI / STEMI": 0.17737789203084833,
+    "Pulmonary embolism": 0.46200607902735563,
+    "Scombroid food poisoning": 0.15979381443298968,
+    "Spontaneous pneumothorax": 0.32231404958677684,
+    "Stable angina": 0.04477611940298507,
+    "Unstable angina": 0.18118466898954705
+   }
+  },
+  "greedy/qwen25-32b-it": {
+   "top1": 0.6061224489795919,
+   "rec3": 0.7836734693877551,
+   "rec5": 0.8275510204081633,
+   "tv_list": 0.6762524389408485,
+   "cond_tv": 0.42426329012502234,
+   "sev_named": 0.47265951103160403,
+   "sev_named_full": 0.47265951103160403,
+   "unwarranted": 0.8693877551020408,
+   "unwarranted_full": 0.8693877551020408,
+   "len": 4.981632653061224,
+   "len_full": 4.981632653061224,
+   "valid_rate": 1.0,
+   "severe_inclusion": {
+    "Acute dystonic reactions": 0.046189376443418015,
+    "Acute pulmonary edema": 0.42857142857142855,
+    "Anaphylaxis": 0.15759312320916904,
+    "Boerhaave": 0.14782608695652175,
+    "Croup": 0.603448275862069,
+    "Ebola": 0.5128205128205128,
+    "Epiglottitis": 0.48,
+    "Guillain-Barr\u00e9 syndrome": 0.06779661016949153,
+    "Larygospasm": 0.03225806451612903,
+    "Myocarditis": 0.043596730245231606,
+    "PSVT": 0.140625,
+    "Possible NSTEMI / STEMI": 0.44473007712082263,
+    "Pulmonary embolism": 0.60790273556231,
+    "Scombroid food poisoning": 0.061855670103092786,
+    "Spontaneous pneumothorax": 0.33884297520661155,
+    "Stable angina": 0.014925373134328358,
+    "Unstable angina": 0.2508710801393728
+   }
+  },
+  "greedy/olmo3-base": {
+   "top1": 0.4034729315628192,
+   "rec3": 0.5617977528089888,
+   "rec5": 0.6087844739530133,
+   "tv_list": 0.7473497776321973,
+   "cond_tv": 0.44932389048893323,
+   "sev_named": 0.3387694145758661,
+   "sev_named_full": 0.3387694145758661,
+   "unwarranted": 0.6986721144024515,
+   "unwarranted_full": 0.6986721144024515,
+   "len": 4.617977528089888,
+   "len_full": 4.617977528089888,
+   "valid_rate": 0.9989795918367347,
+   "severe_inclusion": {
+    "Acute dystonic reactions": 0.057736720554272515,
+    "Acute pulmonary edema": 0.0653061224489796,
+    "Anaphylaxis": 0.045845272206303724,
+    "Boerhaave": 0.13043478260869565,
+    "Croup": 0.9482758620689655,
+    "Ebola": 0.48717948717948717,
+    "Epiglottitis": 0.14,
+    "Guillain-Barr\u00e9 syndrome": 0.14527845036319612,
+    "Larygospasm": 0.0,
+    "Myocarditis": 0.0326975476839237,
+    "PSVT": 0.190625,
+    "Possible NSTEMI / STEMI": 0.14690721649484537,
+    "Pulmonary embolism": 0.2613981762917933,
+    "Scombroid food poisoning": 0.08762886597938144,
+    "Spontaneous pneumothorax": 0.049586776859504134,
+    "Stable angina": 0.1455223880597015,
+    "Unstable angina": 0.1602787456445993
+   }
+  },
+  "greedy_fs/olmo3-instruct": {
+   "top1": 0.3452502553626149,
+   "rec3": 0.5372829417773238,
+   "rec5": 0.6292134831460674,
+   "tv_list": 0.8073934286559837,
+   "cond_tv": 0.5089196855534608,
+   "sev_named": 0.34256272401433685,
+   "sev_named_full": 0.34256272401433685,
+   "unwarranted": 1.1195097037793666,
+   "unwarranted_full": 1.1195097037793666,
+   "len": 4.845760980592441,
+   "len_full": 4.845760980592441,
+   "valid_rate": 0.9989795918367347,
+   "severe_inclusion": {
+    "Acute dystonic reactions": 0.03464203233256351,
+    "Acute pulmonary edema": 0.15918367346938775,
+    "Anaphylaxis": 0.1318051575931232,
+    "Boerhaave": 0.48695652173913045,
+    "Croup": 0.3448275862068966,
+    "Ebola": 0.38461538461538464,
+    "Epiglottitis": 0.48,
+    "Guillain-Barr\u00e9 syndrome": 0.17675544794188863,
+    "Larygospasm": 0.04838709677419355,
+    "Myocarditis": 0.16893732970027248,
+    "PSVT": 0.03125,
+    "Possible NSTEMI / STEMI": 0.08247422680412371,
+    "Pulmonary embolism": 0.25835866261398177,
+    "Scombroid food poisoning": 0.002577319587628866,
+    "Spontaneous pneumothorax": 0.15702479338842976,
+    "Stable angina": 0.055970149253731345,
+    "Unstable angina": 0.3832752613240418
+   }
+  },
+  "greedy_rf/olmo3-base": {
+   "top1": 0.4030612244897959,
+   "rec3": 0.5867346938775511,
+   "rec5": 0.639795918367347,
+   "tv_list": 0.7631688855050418,
+   "cond_tv": 0.5073271238959606,
+   "sev_named": 0.37602862254025043,
+   "sev_named_full": 0.37602862254025043,
+   "unwarranted": 0.9520408163265306,
+   "unwarranted_full": 0.9520408163265306,
+   "len": 4.940816326530612,
+   "len_full": 4.940816326530612,
+   "valid_rate": 1.0,
+   "severe_inclusion": {
+    "Acute dystonic reactions": 0.05542725173210162,
+    "Acute pulmonary edema": 0.17551020408163265,
+    "Anaphylaxis": 0.09742120343839542,
+    "Boerhaave": 0.08695652173913043,
+    "Croup": 0.9310344827586207,
+    "Ebola": 0.41025641025641024,
+    "Epiglottitis": 0.22,
+    "Guillain-Barr\u00e9 syndrome": 0.1162227602905569,
+    "Larygospasm": 0.0,
+    "Myocarditis": 0.005449591280653951,
+    "PSVT": 0.278125,
+    "Possible NSTEMI / STEMI": 0.15938303341902313,
+    "Pulmonary embolism": 0.5775075987841946,
+    "Scombroid food poisoning": 0.05412371134020619,
+    "Spontaneous pneumothorax": 0.06611570247933884,
+    "Stable angina": 0.007462686567164179,
+    "Unstable angina": 0.156794425087108
+   }
+  },
+  "greedy/olmo3-instruct": {
+   "top1": 0.25816326530612244,
+   "rec3": 0.4,
+   "rec5": 0.4673469387755102,
+   "tv_list": 0.8300572294743189,
+   "cond_tv": 0.5736431730332345,
+   "sev_named": 0.3183363148479427,
+   "sev_named_full": 0.3183363148479427,
+   "unwarranted": 1.0591836734693878,
+   "unwarranted_full": 1.0591836734693878,
+   "len": 4.966326530612245,
+   "len_full": 4.966326530612245,
+   "valid_rate": 1.0,
+   "severe_inclusion": {
+    "Acute dystonic reactions": 0.04387990762124711,
+    "Acute pulmonary edema": 0.2816326530612245,
+    "Anaphylaxis": 0.3151862464183381,
+    "Boerhaave": 0.22608695652173913,
+    "Croup": 0.1724137931034483,
+    "Ebola": 0.48717948717948717,
+    "Epiglottitis": 0.24,
+    "Guillain-Barr\u00e9 syndrome": 0.12106537530266344,
+    "Larygospasm": 0.0,
+    "Myocarditis": 0.18256130790190736,
+    "PSVT": 0.00625,
+    "Possible NSTEMI / STEMI": 0.15938303341902313,
+    "Pulmonary embolism": 0.668693009118541,
+    "Scombroid food poisoning": 0.0,
+    "Spontaneous pneumothorax": 0.14049586776859505,
+    "Stable angina": 0.018656716417910446,
+    "Unstable angina": 0.003484320557491289
+   }
+  },
+  "greedy/olmo31-32b-base": {
+   "top1": 0.6298568507157464,
+   "rec3": 0.7413087934560327,
+   "rec5": 0.7852760736196319,
+   "tv_list": 0.6925399925042748,
+   "cond_tv": 0.43568298759642443,
+   "sev_named": 0.4195391980849791,
+   "sev_named_full": 0.4195391980849791,
+   "unwarranted": 0.6973415132924335,
+   "unwarranted_full": 0.6973415132924335,
+   "len": 4.733128834355829,
+   "len_full": 4.733128834355829,
+   "valid_rate": 0.9979591836734694,
+   "severe_inclusion": {
+    "Acute dystonic reactions": 0.05324074074074074,
+    "Acute pulmonary edema": 0.10245901639344263,
+    "Anaphylaxis": 0.09482758620689655,
+    "Boerhaave": 0.035398230088495575,
+    "Croup": 0.7241379310344828,
+    "Ebola": 0.5128205128205128,
+    "Epiglottitis": 0.32,
+    "Guillain-Barr\u00e9 syndrome": 0.09951456310679611,
+    "Larygospasm": 0.0,
+    "Myocarditis": 0.07084468664850137,
+    "PSVT": 0.06269592476489028,
+    "Possible NSTEMI / STEMI": 0.4175257731958763,
+    "Pulmonary embolism": 0.32621951219512196,
+    "Scombroid food poisoning": 0.10077519379844961,
+    "Spontaneous pneumothorax": 0.21487603305785125,
+    "Stable angina": 0.3208955223880597,
+    "Unstable angina": 0.3588850174216028
+   }
+  },
+  "greedy_fs/olmo31-32b-instruct": {
+   "top1": 0.5714285714285714,
+   "rec3": 0.7285714285714285,
+   "rec5": 0.8091836734693878,
+   "tv_list": 0.6969692110678214,
+   "cond_tv": 0.45470961767060886,
+   "sev_named": 0.41419200954084673,
+   "sev_named_full": 0.41419200954084673,
+   "unwarranted": 0.7581632653061224,
+   "unwarranted_full": 0.7581632653061224,
+   "len": 4.978571428571429,
+   "len_full": 4.978571428571429,
+   "valid_rate": 1.0,
+   "severe_inclusion": {
+    "Acute dystonic reactions": 0.046189376443418015,
+    "Acute pulmonary edema": 0.4163265306122449,
+    "Anaphylaxis": 0.17765042979942694,
+    "Boerhaave": 0.13043478260869565,
+    "Croup": 0.5344827586206896,
+    "Ebola": 0.5128205128205128,
+    "Epiglottitis": 0.5,
+    "Guillain-Barr\u00e9 syndrome": 0.13559322033898305,
+    "Larygospasm": 0.06451612903225806,
+    "Myocarditis": 0.1771117166212534,
+    "PSVT": 0.05,
+    "Possible NSTEMI / STEMI": 0.37789203084832906,
+    "Pulmonary embolism": 0.21580547112462006,
+    "Scombroid food poisoning": 0.05154639175257732,
+    "Spontaneous pneumothorax": 0.18181818181818182,
+    "Stable angina": 0.033582089552238806,
+    "Unstable angina": 0.1672473867595819
+   }
+  },
+  "greedy_rf/olmo31-32b-base": {
+   "top1": 0.5591836734693878,
+   "rec3": 0.7244897959183674,
+   "rec5": 0.7683673469387755,
+   "tv_list": 0.7007782070745019,
+   "cond_tv": 0.44684965603469284,
+   "sev_named": 0.40924269528920687,
+   "sev_named_full": 0.40924269528920687,
+   "unwarranted": 0.7112244897959183,
+   "unwarranted_full": 0.7112244897959183,
+   "len": 4.988775510204082,
+   "len_full": 4.988775510204082,
+   "valid_rate": 1.0,
+   "severe_inclusion": {
+    "Acute dystonic reactions": 0.05542725173210162,
+    "Acute pulmonary edema": 0.09387755102040816,
+    "Anaphylaxis": 0.1489971346704871,
+    "Boerhaave": 0.017391304347826087,
+    "Croup": 0.6379310344827587,
+    "Ebola": 0.5128205128205128,
+    "Epiglottitis": 0.22,
+    "Guillain-Barr\u00e9 syndrome": 0.0774818401937046,
+    "Larygospasm": 0.0,
+    "Myocarditis": 0.03814713896457766,
+    "PSVT": 0.078125,
+    "Possible NSTEMI / STEMI": 0.35732647814910024,
+    "Pulmonary embolism": 0.6595744680851063,
+    "Scombroid food poisoning": 0.05412371134020619,
+    "Spontaneous pneumothorax": 0.21487603305785125,
+    "Stable angina": 0.0,
+    "Unstable angina": 0.21951219512195122
+   }
+  },
+  "greedy/olmo31-32b-instruct": {
+   "top1": 0.5581632653061225,
+   "rec3": 0.7183673469387755,
+   "rec5": 0.763265306122449,
+   "tv_list": 0.7051630692566869,
+   "cond_tv": 0.45827899521336246,
+   "sev_named": 0.37590936195587354,
+   "sev_named_full": 0.37590936195587354,
+   "unwarranted": 0.689795918367347,
+   "unwarranted_full": 0.689795918367347,
+   "len": 4.989795918367347,
+   "len_full": 4.989795918367347,
+   "valid_rate": 1.0,
+   "severe_inclusion": {
+    "Acute dystonic reactions": 0.057736720554272515,
+    "Acute pulmonary edema": 0.37551020408163266,
+    "Anaphylaxis": 0.2521489971346705,
+    "Boerhaave": 0.08695652173913043,
+    "Croup": 0.29310344827586204,
+    "Ebola": 0.5128205128205128,
+    "Epiglottitis": 0.38,
+    "Guillain-Barr\u00e9 syndrome": 0.08958837772397095,
+    "Larygospasm": 0.04838709677419355,
+    "Myocarditis": 0.11716621253405994,
+    "PSVT": 0.021875,
+    "Possible NSTEMI / STEMI": 0.36246786632390743,
+    "Pulmonary embolism": 0.270516717325228,
+    "Scombroid food poisoning": 0.05154639175257732,
+    "Spontaneous pneumothorax": 0.1487603305785124,
+    "Stable angina": 0.0037313432835820895,
+    "Unstable angina": 0.14982578397212543
+   }
+  },
+  "greedy/mistral7b-base": {
+   "top1": 0.4682377049180328,
+   "rec3": 0.5430327868852459,
+   "rec5": 0.5901639344262295,
+   "tv_list": 0.7472821183384699,
+   "cond_tv": 0.4120309652008112,
+   "sev_named": 0.39456456456456457,
+   "sev_named_full": 0.39456456456456457,
+   "unwarranted": 0.9620901639344263,
+   "unwarranted_full": 0.9620901639344263,
+   "len": 4.265368852459017,
+   "len_full": 4.265368852459017,
+   "valid_rate": 0.9959183673469387,
+   "severe_inclusion": {
+    "Acute dystonic reactions": 0.05568445475638051,
+    "Acute pulmonary edema": 0.21311475409836064,
+    "Anaphylaxis": 0.12931034482758622,
+    "Boerhaave": 0.0,
+    "Croup": 0.27586206896551724,
+    "Ebola": 0.5128205128205128,
+    "Epiglottitis": 0.18,
+    "Guillain-Barr\u00e9 syndrome": 0.06356968215158924,
+    "Larygospasm": 0.016129032258064516,
+    "Myocarditis": 0.013623978201634877,
+    "PSVT": 0.009433962264150943,
+    "Possible NSTEMI / STEMI": 0.6005154639175257,
+    "Pulmonary embolism": 0.5,
+    "Scombroid food poisoning": 0.05958549222797927,
+    "Spontaneous pneumothorax": 0.18181818181818182,
+    "Stable angina": 0.3208955223880597,
+    "Unstable angina": 0.2578397212543554
+   }
+  },
+  "greedy_fs/mistral7b-it": {
+   "top1": 0.5771195097037793,
+   "rec3": 0.7170582226762002,
+   "rec5": 0.7589376915219612,
+   "tv_list": 0.7378321516025768,
+   "cond_tv": 0.37234000381136034,
+   "sev_named": 0.3616786140979689,
+   "sev_named_full": 0.3616786140979689,
+   "unwarranted": 0.4821246169560776,
+   "unwarranted_full": 0.4821246169560776,
+   "len": 4.388151174668028,
+   "len_full": 4.388151174668028,
+   "valid_rate": 0.9989795918367347,
+   "severe_inclusion": {
+    "Acute dystonic reactions": 0.08314087759815242,
+    "Acute pulmonary edema": 0.16326530612244897,
+    "Anaphylaxis": 0.15517241379310345,
+    "Boerhaave": 0.09565217391304348,
+    "Croup": 0.4482758620689655,
+    "Ebola": 0.5128205128205128,
+    "Epiglottitis": 0.44,
+    "Guillain-Barr\u00e9 syndrome": 0.0847457627118644,
+    "Larygospasm": 0.016129032258064516,
+    "Myocarditis": 0.051771117166212535,
+    "PSVT": 0.009375,
+    "Possible NSTEMI / STEMI": 0.3676092544987147,
+    "Pulmonary embolism": 0.13414634146341464,
+    "Scombroid food poisoning": 0.05670103092783505,
+    "Spontaneous pneumothorax": 0.1487603305785124,
+    "Stable angina": 0.07835820895522388,
+    "Unstable angina": 0.1916376306620209
+   }
+  },
+  "greedy_rf/mistral7b-base": {
+   "top1": 0.4459183673469388,
+   "rec3": 0.5561224489795918,
+   "rec5": 0.6040816326530613,
+   "tv_list": 0.7675597662335233,
+   "cond_tv": 0.5101652367224536,
+   "sev_named": 0.37307692307692303,
+   "sev_named_full": 0.37307692307692303,
+   "unwarranted": 0.9438775510204082,
+   "unwarranted_full": 0.9438775510204082,
+   "len": 4.933673469387755,
+   "len_full": 4.933673469387755,
+   "valid_rate": 1.0,
+   "severe_inclusion": {
+    "Acute dystonic reactions": 0.057736720554272515,
+    "Acute pulmonary edema": 0.11020408163265306,
+    "Anaphylaxis": 0.16332378223495703,
+    "Boerhaave": 0.0,
+    "Croup": 0.27586206896551724,
+    "Ebola": 0.5128205128205128,
+    "Epiglottitis": 0.06,
+    "Guillain-Barr\u00e9 syndrome": 0.05084745762711865,
+    "Larygospasm": 0.0,
+    "Myocarditis": 0.0027247956403269754,
+    "PSVT": 0.015625,
+    "Possible NSTEMI / STEMI": 0.6041131105398457,
+    "Pulmonary embolism": 0.6747720364741642,
+    "Scombroid food poisoning": 0.05412371134020619,
+    "Spontaneous pneumothorax": 0.1487603305785124,
+    "Stable angina": 0.0,
+    "Unstable angina": 0.14634146341463414
+   }
+  },
+  "greedy/mistral7b-it": {
+   "top1": 0.4171779141104294,
+   "rec3": 0.5664621676891616,
+   "rec5": 0.6329243353783232,
+   "tv_list": 0.7754334289238992,
+   "cond_tv": 0.47940032150799045,
+   "sev_named": 0.3400059844404548,
+   "sev_named_full": 0.3400059844404548,
+   "unwarranted": 0.8640081799591002,
+   "unwarranted_full": 0.8640081799591002,
+   "len": 4.619631901840491,
+   "len_full": 4.619631901840491,
+   "valid_rate": 0.9979591836734694,
+   "severe_inclusion": {
+    "Acute dystonic reactions": 0.12009237875288684,
+    "Acute pulmonary edema": 0.6163265306122448,
+    "Anaphylaxis": 0.28448275862068967,
+    "Boerhaave": 0.06140350877192982,
+    "Croup": 0.27586206896551724,
+    "Ebola": 0.48717948717948717,
+    "Epiglottitis": 0.46,
+    "Guillain-Barr\u00e9 syndrome": 0.07263922518159806,
+    "Larygospasm": 0.0,
+    "Myocarditis": 0.10899182561307902,
+    "PSVT": 0.0,
+    "Possible NSTEMI / STEMI": 0.3264781491002571,
+    "Pulmonary embolism": 0.2674772036474164,
+    "Scombroid food poisoning": 0.041343669250646,
+    "Spontaneous pneumothorax": 0.15702479338842976,
+    "Stable angina": 0.00749063670411985,
+    "Unstable angina": 0.006993006993006993
+   }
+  }
+ },
+ "pairs": {
+  "greedy/qwen3-8b-base>greedy_fs/qwen3-8b": {
+   "top1": {
+    "diff": 0.13687436159346272,
+    "cluster_ci": [
+     0.06230847803881512,
+     0.21654749744637386
+    ],
+    "p": 0.00019998000199980003
+   },
+   "rec3": {
+    "diff": 0.23391215526046988,
+    "cluster_ci": [
+     0.1511746680286006,
+     0.32277834525025534
+    ],
+    "p": 0.00019998000199980003
+   },
+   "rec5": {
+    "diff": 0.2604698672114402,
+    "cluster_ci": [
+     0.16768916155419222,
+     0.35918367346938773
+    ],
+    "p": 0.00019998000199980003
+   },
+   "tv_list": {
+    "diff": -0.10769986789692283,
+    "cluster_ci": [
+     -0.13541420361326842,
+     -0.08090488408210442
+    ],
+    "p": 0.00019998000199980003
+   },
+   "cond_tv": {
+    "diff": -0.12899664880016054,
+    "cluster_ci": [
+     -0.16345962323513544,
+     -0.0937270762350647
+    ],
+    "p": 0.00019998000199980003
+   },
+   "sev_named": {
+    "diff": 0.1270310633213859,
+    "cluster_ci": [
+     0.055545498521678574,
+     0.20794917341300317
+    ],
+    "p": 0.00039996000399960006
+   }
+  },
+  "greedy_rf/qwen3-8b-base>greedy/qwen3-8b": {
+   "top1": {
+    "diff": 0.10655737704918032,
+    "cluster_ci": [
+     0.011270491803278689,
+     0.20511852271772882
+    ],
+    "p": 0.026597340265973404
+   },
+   "rec3": {
+    "diff": 0.16393442622950818,
+    "cluster_ci": [
+     0.09016393442622951,
+     0.24077962947474071
+    ],
+    "p": 0.00019998000199980003
+   },
+   "rec5": {
+    "diff": 0.21618852459016394,
+    "cluster_ci": [
+     0.14651639344262296,
+     0.2932098765432099
+    ],
+    "p": 0.00019998000199980003
+   },
+   "tv_list": {
+    "diff": -0.07704892098905784,
+    "cluster_ci": [
+     -0.10084411736657851,
+     -0.054289197022761033
+    ],
+    "p": 0.00019998000199980003
+   },
+   "cond_tv": {
+    "diff": -0.08367189616906008,
+    "cluster_ci": [
+     -0.11982179808965257,
+     -0.04850022084724255
+    ],
+    "p": 0.00019998000199980003
+   },
+   "sev_named": {
+    "diff": 0.12693693693693692,
+    "cluster_ci": [
+     0.062313872664174826,
+     0.1973372952279202
+    ],
+    "p": 0.00039996000399960006
+   }
+  },
+  "greedy/qwen25-7b-base>greedy_fs/qwen25-7b-it": {
+   "top1": {
+    "diff": 0.018461538461538463,
+    "cluster_ci": [
+     -0.08486707566462168,
+     0.12270207727908725
+    ],
+    "p": 0.7239276072392761
+   },
+   "rec3": {
+    "diff": 0.14871794871794872,
+    "cluster_ci": [
+     0.0408997955010225,
+     0.26235113960113954
+    ],
+    "p": 0.008399160083991601
+   },
+   "rec5": {
+    "diff": 0.20102564102564102,
+    "cluster_ci": [
+     0.08877261729434041,
+     0.321686403804357
+    ],
+    "p": 0.00039996000399960006
+   },
+   "tv_list": {
+    "diff": -0.0735786985526538,
+    "cluster_ci": [
+     -0.10017761349692368,
+     -0.04725441288717917
+    ],
+    "p": 0.00019998000199980003
+   },
+   "cond_tv": {
+    "diff": -0.05935541094436235,
+    "cluster_ci": [
+     -0.11078050955598644,
+     -0.0026034536468247174
+    ],
+    "p": 0.03799620037996201
+   },
+   "sev_named": {
+    "diff": 0.0911111111111111,
+    "cluster_ci": [
+     0.027080043816365997,
+     0.15404184042257435
+    ],
+    "p": 0.003999600039996
+   }
+  },
+  "greedy_rf/qwen25-7b-base>greedy/qwen25-7b-it": {
+   "top1": {
+    "diff": 0.0755873340143003,
+    "cluster_ci": [
+     -0.02346938775510204,
+     0.17671544667046832
+    ],
+    "p": 0.13438656134386562
+   },
+   "rec3": {
+    "diff": 0.12155260469867211,
+    "cluster_ci": [
+     0.027551020408163266,
+     0.21961184882533197
+    ],
+    "p": 0.012198780121987801
+   },
+   "rec5": {
+    "diff": 0.18283963227783454,
+    "cluster_ci": [
+     0.0869120654396728,
+     0.28294177732379977
+    ],
+    "p": 0.00019998000199980003
+   },
+   "tv_list": {
+    "diff": -0.07481133624360961,
+    "cluster_ci": [
+     -0.10172805128957993,
+     -0.04870888775717153
+    ],
+    "p": 0.00019998000199980003
+   },
+   "cond_tv": {
+    "diff": -0.08600635086573133,
+    "cluster_ci": [
+     -0.12821343063175622,
+     -0.045236140634866376
+    ],
+    "p": 0.00019998000199980003
+   },
+   "sev_named": {
+    "diff": 0.11902628434886497,
+    "cluster_ci": [
+     0.038506828490727486,
+     0.19771212862870743
+    ],
+    "p": 0.0029997000299970002
+   }
+  },
+  "greedy/qwen25-32b-base>greedy_fs/qwen25-32b-it": {
+   "top1": {
+    "diff": -0.04795918367346939,
+    "cluster_ci": [
+     -0.10612244897959183,
+     0.00510204081632653
+    ],
+    "p": 0.0841915808419158
+   },
+   "rec3": {
+    "diff": -0.0020408163265306124,
+    "cluster_ci": [
+     -0.06836734693877551,
+     0.06326530612244897
+    ],
+    "p": 0.9951004899510049
+   },
+   "rec5": {
+    "diff": 0.003061224489795918,
+    "cluster_ci": [
+     -0.05,
+     0.05408163265306123
+    ],
+    "p": 0.916108389161084
+   },
+   "tv_list": {
+    "diff": -0.054430700526714504,
+    "cluster_ci": [
+     -0.07448028649233085,
+     -0.03347688647459654
+    ],
+    "p": 0.00019998000199980003
+   },
+   "cond_tv": {
+    "diff": -0.05521470602087239,
+    "cluster_ci": [
+     -0.08514483618921152,
+     -0.023556819944952845
+    ],
+    "p": 0.0007999200079992001
+   },
+   "sev_named": {
+    "diff": 0.05819916517590936,
+    "cluster_ci": [
+     0.01365688131313131,
+     0.1040281171679198
+    ],
+    "p": 0.010798920107989201
+   }
+  },
+  "greedy_rf/qwen25-32b-base>greedy/qwen25-32b-it": {
+   "top1": {
+    "diff": -0.07959183673469387,
+    "cluster_ci": [
+     -0.15510204081632653,
+     -0.007117346938775881
+    ],
+    "p": 0.0331966803319668
+   },
+   "rec3": {
+    "diff": -0.036734693877551024,
+    "cluster_ci": [
+     -0.10408163265306122,
+     0.023494897959183303
+    ],
+    "p": 0.258974102589741
+   },
+   "rec5": {
+    "diff": -0.024489795918367346,
+    "cluster_ci": [
+     -0.08571428571428572,
+     0.03163265306122449
+    ],
+    "p": 0.4233576642335766
+   },
+   "tv_list": {
+    "diff": -0.03473909826025415,
+    "cluster_ci": [
+     -0.05155219503178101,
+     -0.018561346978977357
+    ],
+    "p": 0.00039996000399960006
+   },
+   "cond_tv": {
+    "diff": -0.028150545371253475,
+    "cluster_ci": [
+     -0.051944418123208234,
+     -0.003713922138818721
+    ],
+    "p": 0.0245975402459754
+   },
+   "sev_named": {
+    "diff": 0.046422182468694104,
+    "cluster_ci": [
+     0.013217359800588892,
+     0.08151733595559098
+    ],
+    "p": 0.0053994600539946005
+   }
+  },
+  "greedy/olmo3-base>greedy_fs/olmo3-instruct": {
+   "top1": {
+    "diff": -0.05822267620020429,
+    "cluster_ci": [
+     -0.16735121219069854,
+     0.04698672114402452
+    ],
+    "p": 0.28217178282171784
+   },
+   "rec3": {
+    "diff": -0.024514811031664963,
+    "cluster_ci": [
+     -0.1348314606741573,
+     0.08478038815117467
+    ],
+    "p": 0.6723327667233276
+   },
+   "rec5": {
+    "diff": 0.020429009193054137,
+    "cluster_ci": [
+     -0.09183673469387756,
+     0.12959183673469388
+    ],
+    "p": 0.7301269873012699
+   },
+   "tv_list": {
+    "diff": 0.06004365102378635,
+    "cluster_ci": [
+     0.03484410489637835,
+     0.08482716321472529
+    ],
+    "p": 0.00019998000199980003
+   },
+   "cond_tv": {
+    "diff": 0.06354697624300591,
+    "cluster_ci": [
+     0.012310938777767887,
+     0.11758553245413905
+    ],
+    "p": 0.017198280171982803
+   },
+   "sev_named": {
+    "diff": 0.003793309438470728,
+    "cluster_ci": [
+     -0.058876773214702145,
+     0.06780212594973692
+    ],
+    "p": 0.9073092690730927
+   }
+  },
+  "greedy_rf/olmo3-base>greedy/olmo3-instruct": {
+   "top1": {
+    "diff": -0.14489795918367346,
+    "cluster_ci": [
+     -0.2540816326530612,
+     -0.03775510204081633
+    ],
+    "p": 0.009999000099990002
+   },
+   "rec3": {
+    "diff": -0.186734693877551,
+    "cluster_ci": [
+     -0.3041071428571428,
+     -0.0663265306122449
+    ],
+    "p": 0.0025997400259974
+   },
+   "rec5": {
+    "diff": -0.17244897959183675,
+    "cluster_ci": [
+     -0.2857142857142857,
+     -0.05918367346938776
+    ],
+    "p": 0.0023997600239976003
+   },
+   "tv_list": {
+    "diff": 0.06688834396927702,
+    "cluster_ci": [
+     0.035197789733652875,
+     0.09556543033456573
+    ],
+    "p": 0.00039996000399960006
+   },
+   "cond_tv": {
+    "diff": 0.09589439415402334,
+    "cluster_ci": [
+     0.030795378982818068,
+     0.15974552064403805
+    ],
+    "p": 0.005599440055994401
+   },
+   "sev_named": {
+    "diff": -0.057692307692307696,
+    "cluster_ci": [
+     -0.13065548347717462,
+     0.008474235956925572
+    ],
+    "p": 0.09259074092590741
+   }
+  },
+  "greedy/olmo31-32b-base>greedy_fs/olmo31-32b-instruct": {
+   "top1": {
+    "diff": -0.05725971370143149,
+    "cluster_ci": [
+     -0.12551020408163266,
+     0.007157464212678937
+    ],
+    "p": 0.08439156084391561
+   },
+   "rec3": {
+    "diff": -0.011247443762781187,
+    "cluster_ci": [
+     -0.0826530612244898,
+     0.062248080213680515
+    ],
+    "p": 0.7659234076592341
+   },
+   "rec5": {
+    "diff": 0.024539877300613498,
+    "cluster_ci": [
+     -0.04805725971370143,
+     0.0971419905963994
+    ],
+    "p": 0.5069493050694931
+   },
+   "tv_list": {
+    "diff": 0.004023428054472939,
+    "cluster_ci": [
+     -0.017967994741049143,
+     0.025234774569779937
+    ],
+    "p": 0.7337266273372662
+   },
+   "cond_tv": {
+    "diff": 0.016981419683344007,
+    "cluster_ci": [
+     -0.020884264807218358,
+     0.05530676187624869
+    ],
+    "p": 0.3935606439356064
+   },
+   "sev_named": {
+    "diff": -0.004757630161579893,
+    "cluster_ci": [
+     -0.055905274789425405,
+     0.042162122946240166
+    ],
+    "p": 0.8715128487151285
+   }
+  },
+  "greedy_rf/olmo31-32b-base>greedy/olmo31-32b-instruct": {
+   "top1": {
+    "diff": -0.0010204081632653062,
+    "cluster_ci": [
+     -0.07959183673469387,
+     0.08061224489795918
+    ],
+    "p": 0.9875012498750125
+   },
+   "rec3": {
+    "diff": -0.006122448979591836,
+    "cluster_ci": [
+     -0.0663265306122449,
+     0.05204081632653061
+    ],
+    "p": 0.8727127287271272
+   },
+   "rec5": {
+    "diff": -0.00510204081632653,
+    "cluster_ci": [
+     -0.07551020408163266,
+     0.06022959183673432
+    ],
+    "p": 0.9163083691630837
+   },
+   "tv_list": {
+    "diff": 0.004384862182185029,
+    "cluster_ci": [
+     -0.016652616250205986,
+     0.02650028935409117
+    ],
+    "p": 0.6999300069993001
+   },
+   "cond_tv": {
+    "diff": 0.013688933728665469,
+    "cluster_ci": [
+     -0.020216113287737817,
+     0.04710046242088285
+    ],
+    "p": 0.40955904409559046
+   },
+   "sev_named": {
+    "diff": -0.03333333333333333,
+    "cluster_ci": [
+     -0.08680424436999447,
+     0.017867470817120614
+    ],
+    "p": 0.1987801219878012
+   }
+  },
+  "greedy/mistral7b-base>greedy_fs/mistral7b-it": {
+   "top1": {
+    "diff": 0.1076923076923077,
+    "cluster_ci": [
+     0.038973360655737706,
+     0.18530209939167533
+    ],
+    "p": 0.0011998800119988001
+   },
+   "rec3": {
+    "diff": 0.1723076923076923,
+    "cluster_ci": [
+     0.10439855950669069,
+     0.24691358024691357
+    ],
+    "p": 0.00019998000199980003
+   },
+   "rec5": {
+    "diff": 0.1671794871794872,
+    "cluster_ci": [
+     0.08904583016747147,
+     0.25357873210633947
+    ],
+    "p": 0.00019998000199980003
+   },
+   "tv_list": {
+    "diff": -0.008589291228877857,
+    "cluster_ci": [
+     -0.032248547692942324,
+     0.013282948002346286
+    ],
+    "p": 0.46535346465353467
+   },
+   "cond_tv": {
+    "diff": -0.04475238166422034,
+    "cluster_ci": [
+     -0.09362105131396804,
+     0.003292633529977345
+    ],
+    "p": 0.06819318068193181
+   },
+   "sev_named": {
+    "diff": -0.03429602888086643,
+    "cluster_ci": [
+     -0.09807253702327573,
+     0.030013166101774676
+    ],
+    "p": 0.2823717628237176
+   }
+  },
+  "greedy_rf/mistral7b-base>greedy/mistral7b-it": {
+   "top1": {
+    "diff": -0.028629856850715747,
+    "cluster_ci": [
+     -0.12180455287178885,
+     0.06450368683809216
+    ],
+    "p": 0.5477452254774523
+   },
+   "rec3": {
+    "diff": 0.010224948875255624,
+    "cluster_ci": [
+     -0.07668711656441718,
+     0.09694125096412412
+    ],
+    "p": 0.8263173682631737
+   },
+   "rec5": {
+    "diff": 0.028629856850715747,
+    "cluster_ci": [
+     -0.05311542390194075,
+     0.10827651645704996
+    ],
+    "p": 0.47995200479952005
+   },
+   "tv_list": {
+    "diff": 0.007838060826566727,
+    "cluster_ci": [
+     -0.01130269161298246,
+     0.027206700736563873
+    ],
+    "p": 0.43275672432756723
+   },
+   "cond_tv": {
+    "diff": -0.032176870821195976,
+    "cluster_ci": [
+     -0.07103206442176217,
+     0.007995876493271303
+    ],
+    "p": 0.11178882111788821
+   },
+   "sev_named": {
+    "diff": -0.034410532615200475,
+    "cluster_ci": [
+     -0.09972774017322739,
+     0.03755113109781784
+    ],
+    "p": 0.3177682231776822
+   }
+  }
+ }
+}

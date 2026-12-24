@@ -1,0 +1,6 @@
+ddx_qwen3_t1 qwen3-8b-base pass1 0.282 ece 0.196
+ddx_qwen3_t1 qwen3-8b pass1 0.556 ece 0.061
+pair25_t1 qwen25-7b-base pass1 0.239 ece 0.29
+pair25_t1 qwen25-7b-it pass1 0.464 ece 0.136
+ddx_olmo_t1 olmo3-base pass1 0.128 ece 0.456
+ddx_olmo_t1 olmo3-instruct pass1 0.272 ece 0.459

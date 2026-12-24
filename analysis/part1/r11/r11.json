@@ -1,0 +1,341 @@
+{
+ "packing_strict": {
+  "pair_q3:qwen3-8b-base>qwen3-8b": {
+   "n": 980,
+   "mean_tv_to": {
+    "pair_q3/qwen3-8b-base": 0.36837321204061957,
+    "pair25_t07/qwen25-7b-base": 0.5665256456353047,
+    "big32_ddx/qwen25-32b-base": 0.43988323509760535,
+    "ddx_olmo/olmo3-base": 0.586085317803167,
+    "big32_ddx/olmo31-32b-base": 0.4264736262899249,
+    "pair25_t07/qwen25-7b-it": 0.43571735056594796,
+    "big32_ddx/qwen25-32b-it": 0.36793528719424523,
+    "ddx_olmo/olmo3-instruct": 0.55348181239666,
+    "big32_ddx/olmo31-32b-instruct": 0.38456584690750883
+   },
+   "ref_tv_of_mean": {
+    "pair_q3/qwen3-8b-base": 0.6911415966048968,
+    "pair25_t07/qwen25-7b-base": 0.7064445862673379,
+    "big32_ddx/qwen25-32b-base": 0.6744383228240877,
+    "ddx_olmo/olmo3-base": 0.7168047478529205,
+    "big32_ddx/olmo31-32b-base": 0.6778780313110043,
+    "pair_q3/qwen3-8b": 0.6923582742458904,
+    "pair25_t07/qwen25-7b-it": 0.6853359108978888,
+    "big32_ddx/qwen25-32b-it": 0.653792103390997,
+    "ddx_olmo/olmo3-instruct": 0.8005468165370435,
+    "big32_ddx/olmo31-32b-instruct": 0.672838678468378
+   },
+   "closest_other_base": "big32_ddx/olmo31-32b-base",
+   "closest_other_post": "big32_ddx/qwen25-32b-it",
+   "own-closest_other_base": {
+    "diff": -0.05810041424930535,
+    "cluster_ci": [
+     -0.07912046777270988,
+     -0.03841861430905135
+    ],
+    "p": 0.00019998000199980003,
+    "n": 980
+   },
+   "own-closest_other_post": {
+    "diff": 0.0004379248463743839,
+    "cluster_ci": [
+     -0.024643896305624455,
+     0.026394751969873287
+    ],
+    "p": 0.9991000899910009,
+    "n": 980
+   },
+   "own-mean_other_post": {
+    "diff": -0.0670518622254709,
+    "cluster_ci": [
+     -0.08943906105968535,
+     -0.044383058467118375
+    ],
+    "p": 0.00019998000199980003,
+    "n": 980
+   }
+  },
+  "pair25_t07:qwen25-7b-base>qwen25-7b-it": {
+   "n": 980,
+   "mean_tv_to": {
+    "pair25_t07/qwen25-7b-base": 0.4637089985645905,
+    "pair_q3/qwen3-8b-base": 0.44980084841417467,
+    "big32_ddx/qwen25-32b-base": 0.4759167798091111,
+    "ddx_olmo/olmo3-base": 0.5746690656825576,
+    "big32_ddx/olmo31-32b-base": 0.47199725056266006,
+    "pair_q3/qwen3-8b": 0.46274563707818583,
+    "big32_ddx/qwen25-32b-it": 0.43578388967669374,
+    "ddx_olmo/olmo3-instruct": 0.636403645361015,
+    "big32_ddx/olmo31-32b-instruct": 0.4855257653350629
+   },
+   "ref_tv_of_mean": {
+    "pair_q3/qwen3-8b-base": 0.6911415966048968,
+    "pair25_t07/qwen25-7b-base": 0.7064445862673379,
+    "big32_ddx/qwen25-32b-base": 0.6744383228240877,
+    "ddx_olmo/olmo3-base": 0.7168047478529205,
+    "big32_ddx/olmo31-32b-base": 0.6778780313110043,
+    "pair_q3/qwen3-8b": 0.6923582742458904,
+    "pair25_t07/qwen25-7b-it": 0.6853359108978888,
+    "big32_ddx/qwen25-32b-it": 0.653792103390997,
+    "ddx_olmo/olmo3-instruct": 0.8005468165370435,
+    "big32_ddx/olmo31-32b-instruct": 0.672838678468378
+   },
+   "closest_other_base": "pair_q3/qwen3-8b-base",
+   "closest_other_post": "big32_ddx/qwen25-32b-it",
+   "own-closest_other_base": {
+    "diff": 0.013908150150415877,
+    "cluster_ci": [
+     -0.008190463929191448,
+     0.03536922900584633
+    ],
+    "p": 0.21657834216578342,
+    "n": 980
+   },
+   "own-closest_other_post": {
+    "diff": 0.027925108887896788,
+    "cluster_ci": [
+     0.003994330663476924,
+     0.05030552320165115
+    ],
+    "p": 0.022797720227977204,
+    "n": 980
+   },
+   "own-mean_other_post": {
+    "diff": -0.04140573579814882,
+    "cluster_ci": [
+     -0.06458654314111278,
+     -0.019172565827065356
+    ],
+    "p": 0.00019998000199980003,
+    "n": 980
+   }
+  },
+  "big32_ddx:qwen25-32b-base>qwen25-32b-it": {
+   "n": 980,
+   "mean_tv_to": {
+    "big32_ddx/qwen25-32b-base": 0.3599802920504312,
+    "pair_q3/qwen3-8b-base": 0.39588694170228794,
+    "pair25_t07/qwen25-7b-base": 0.5369460006590385,
+    "ddx_olmo/olmo3-base": 0.558386315353738,
+    "big32_ddx/olmo31-32b-base": 0.40244728592524776,
+    "pair_q3/qwen3-8b": 0.3784273252446543,
+    "pair25_t07/qwen25-7b-it": 0.41214550138494355,
+    "ddx_olmo/olmo3-instruct": 0.6324071865039769,
+    "big32_ddx/olmo31-32b-instruct": 0.3779889623793407
+   },
+   "ref_tv_of_mean": {
+    "pair_q3/qwen3-8b-base": 0.6911415966048968,
+    "pair25_t07/qwen25-7b-base": 0.7064445862673379,
+    "big32_ddx/qwen25-32b-base": 0.6744383228240877,
+    "ddx_olmo/olmo3-base": 0.7168047478529205,
+    "big32_ddx/olmo31-32b-base": 0.6778780313110043,
+    "pair_q3/qwen3-8b": 0.6923582742458904,
+    "pair25_t07/qwen25-7b-it": 0.6853359108978888,
+    "big32_ddx/qwen25-32b-it": 0.653792103390997,
+    "ddx_olmo/olmo3-instruct": 0.8005468165370435,
+    "big32_ddx/olmo31-32b-instruct": 0.672838678468378
+   },
+   "closest_other_base": "pair_q3/qwen3-8b-base",
+   "closest_other_post": "big32_ddx/olmo31-32b-instruct",
+   "own-closest_other_base": {
+    "diff": -0.0359066496518567,
+    "cluster_ci": [
+     -0.05437185827424902,
+     -0.01670947922401045
+    ],
+    "p": 0.00019998000199980003,
+    "n": 980
+   },
+   "own-closest_other_post": {
+    "diff": -0.01800867032890953,
+    "cluster_ci": [
+     -0.04404322927073826,
+     0.006548315359615329
+    ],
+    "p": 0.15398460153984603,
+    "n": 980
+   },
+   "own-mean_other_post": {
+    "diff": -0.09026195182779766,
+    "cluster_ci": [
+     -0.1061531919846506,
+     -0.0746620372114346
+    ],
+    "p": 0.00019998000199980003,
+    "n": 980
+   }
+  },
+  "ddx_olmo:olmo3-base>olmo3-instruct": {
+   "n": 980,
+   "mean_tv_to": {
+    "ddx_olmo/olmo3-base": 0.6276747483426037,
+    "pair_q3/qwen3-8b-base": 0.596347993429075,
+    "pair25_t07/qwen25-7b-base": 0.6986057652046932,
+    "big32_ddx/qwen25-32b-base": 0.6815393802478027,
+    "big32_ddx/olmo31-32b-base": 0.6022068585462332,
+    "pair_q3/qwen3-8b": 0.58622431520852,
+    "pair25_t07/qwen25-7b-it": 0.6561182752750875,
+    "big32_ddx/qwen25-32b-it": 0.6561164300040349,
+    "big32_ddx/olmo31-32b-instruct": 0.6037261245454406
+   },
+   "ref_tv_of_mean": {
+    "pair_q3/qwen3-8b-base": 0.6911415966048968,
+    "pair25_t07/qwen25-7b-base": 0.7064445862673379,
+    "big32_ddx/qwen25-32b-base": 0.6744383228240877,
+    "ddx_olmo/olmo3-base": 0.7168047478529205,
+    "big32_ddx/olmo31-32b-base": 0.6778780313110043,
+    "pair_q3/qwen3-8b": 0.6923582742458904,
+    "pair25_t07/qwen25-7b-it": 0.6853359108978888,
+    "big32_ddx/qwen25-32b-it": 0.653792103390997,
+    "ddx_olmo/olmo3-instruct": 0.8005468165370435,
+    "big32_ddx/olmo31-32b-instruct": 0.672838678468378
+   },
+   "closest_other_base": "pair_q3/qwen3-8b-base",
+   "closest_other_post": "pair_q3/qwen3-8b",
+   "own-closest_other_base": {
+    "diff": 0.031326754913528786,
+    "cluster_ci": [
+     0.005459332423136874,
+     0.05785457176372429
+    ],
+    "p": 0.018598140185981403,
+    "n": 980
+   },
+   "own-closest_other_post": {
+    "diff": 0.04145043313408367,
+    "cluster_ci": [
+     0.001584375617871842,
+     0.08398685000273425
+    ],
+    "p": 0.04179582041795821,
+    "n": 980
+   },
+   "own-mean_other_post": {
+    "diff": 0.0021284620843329068,
+    "cluster_ci": [
+     -0.027613254151071433,
+     0.033800178316921545
+    ],
+    "p": 0.9147085291470853,
+    "n": 980
+   }
+  },
+  "big32_ddx:olmo31-32b-base>olmo31-32b-instruct": {
+   "n": 980,
+   "mean_tv_to": {
+    "big32_ddx/olmo31-32b-base": 0.386142161315162,
+    "pair_q3/qwen3-8b-base": 0.4380419227562593,
+    "pair25_t07/qwen25-7b-base": 0.5566795103783653,
+    "big32_ddx/qwen25-32b-base": 0.4376339462554057,
+    "ddx_olmo/olmo3-base": 0.5374116204074588,
+    "pair_q3/qwen3-8b": 0.4056136037383714,
+    "pair25_t07/qwen25-7b-it": 0.4731910622408589,
+    "big32_ddx/qwen25-32b-it": 0.3921031928537102,
+    "ddx_olmo/olmo3-instruct": 0.5892902608363594
+   },
+   "ref_tv_of_mean": {
+    "pair_q3/qwen3-8b-base": 0.6911415966048968,
+    "pair25_t07/qwen25-7b-base": 0.7064445862673379,
+    "big32_ddx/qwen25-32b-base": 0.6744383228240877,
+    "ddx_olmo/olmo3-base": 0.7168047478529205,
+    "big32_ddx/olmo31-32b-base": 0.6778780313110043,
+    "pair_q3/qwen3-8b": 0.6923582742458904,
+    "pair25_t07/qwen25-7b-it": 0.6853359108978888,
+    "big32_ddx/qwen25-32b-it": 0.653792103390997,
+    "ddx_olmo/olmo3-instruct": 0.8005468165370435,
+    "big32_ddx/olmo31-32b-instruct": 0.672838678468378
+   },
+   "closest_other_base": "big32_ddx/qwen25-32b-base",
+   "closest_other_post": "big32_ddx/qwen25-32b-it",
+   "own-closest_other_base": {
+    "diff": -0.0514917849402437,
+    "cluster_ci": [
+     -0.06794265711936713,
+     -0.035961735535348524
+    ],
+    "p": 0.00019998000199980003,
+    "n": 980
+   },
+   "own-closest_other_post": {
+    "diff": -0.0059610315385482445,
+    "cluster_ci": [
+     -0.028827516729310523,
+     0.016797099321551916
+    ],
+    "p": 0.6201379862013798,
+    "n": 980
+   },
+   "own-mean_other_post": {
+    "diff": -0.07890736860216298,
+    "cluster_ci": [
+     -0.09243420230888982,
+     -0.06541352874851541
+    ],
+    "p": 0.00019998000199980003,
+    "n": 980
+   }
+  }
+ },
+ "shuffled_pass32": {
+  "pair_q3/qwen3-8b-base": {
+   "real": 0.7316326530612245,
+   "shuffled": 0.06326530612244899,
+   "shuffled_sd": 0.008207786755996004,
+   "patient_dependent": 0.6683673469387755
+  },
+  "pair25_t07/qwen25-7b-base": {
+   "real": 0.6959183673469388,
+   "shuffled": 0.08811224489795919,
+   "shuffled_sd": 0.006945337533390875,
+   "patient_dependent": 0.6078061224489796
+  },
+  "big32_ddx/qwen25-32b-base": {
+   "real": 0.7948979591836735,
+   "shuffled": 0.06270408163265306,
+   "shuffled_sd": 0.007598273275423392,
+   "patient_dependent": 0.7321938775510204
+  },
+  "ddx_olmo/olmo3-base": {
+   "real": 0.7234693877551021,
+   "shuffled": 0.08826530612244897,
+   "shuffled_sd": 0.005518700931832638,
+   "patient_dependent": 0.6352040816326531
+  },
+  "big32_ddx/olmo31-32b-base": {
+   "real": 0.7989795918367347,
+   "shuffled": 0.07244897959183674,
+   "shuffled_sd": 0.010055033902918379,
+   "patient_dependent": 0.726530612244898
+  },
+  "pair_q3/qwen3-8b": {
+   "real": 0.6071428571428571,
+   "shuffled": 0.013673469387755105,
+   "shuffled_sd": 0.003359607680235577,
+   "patient_dependent": 0.5934693877551019
+  },
+  "pair25_t07/qwen25-7b-it": {
+   "real": 0.5979591836734693,
+   "shuffled": 0.02642857142857143,
+   "shuffled_sd": 0.0050600311298846685,
+   "patient_dependent": 0.5715306122448979
+  },
+  "big32_ddx/qwen25-32b-it": {
+   "real": 0.7459183673469387,
+   "shuffled": 0.018367346938775512,
+   "shuffled_sd": 0.003845192588044239,
+   "patient_dependent": 0.7275510204081632
+  },
+  "ddx_olmo/olmo3-instruct": {
+   "real": 0.42244897959183675,
+   "shuffled": 0.03938775510204082,
+   "shuffled_sd": 0.005730661666162845,
+   "patient_dependent": 0.38306122448979596
+  },
+  "big32_ddx/olmo31-32b-instruct": {
+   "real": 0.7561224489795918,
+   "shuffled": 0.028520408163265308,
+   "shuffled_sd": 0.004087686836521285,
+   "patient_dependent": 0.7276020408163265
+  }
+ }
+}

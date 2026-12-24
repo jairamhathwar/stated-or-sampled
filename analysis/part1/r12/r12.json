@@ -1,0 +1,660 @@
+{
+ "reference_ceiling": {
+  "top5_contains_gold": 0.9693877551020408,
+  "top5_contains_gold_prevalence_weighted": 0.9731158337607511
+ },
+ "models": {
+  "pair_q3/qwen3-8b-base": {
+   "auroc_stated_all": 0.5948775420949048,
+   "auroc_agree32_all": 0.8156571178657337,
+   "n_all": 980,
+   "auroc_stated_non_unanimous": 0.5826929183867895,
+   "auroc_agree32_non_unanimous": 0.7940038684719536,
+   "n_non_unanimous": 852,
+   "pass1": 0.38973214285714286,
+   "pass1_prev": 0.38729293498056133,
+   "pass32": 0.7316326530612245,
+   "pass32_prev": 0.7315192263378169,
+   "pass1_valid": 0.4384472408969471,
+   "pass1_valid_prev": 0.43604001515866525,
+   "pass32_valid": 0.7316326530612245,
+   "pass32_valid_prev": 0.7315192263378169,
+   "topm_list": 0.5979591836734693,
+   "topm_list_prev": 0.5864798667945212,
+   "topm_samples": 0.6826530612244898,
+   "topm_samples_prev": 0.6729314868913034,
+   "rec5": 0.6657308457662348,
+   "rec5_prev": 0.6658282296912283,
+   "tv_list": 0.7432350072423318,
+   "tv_list_prev": 0.7377063972241488
+  },
+  "pair_q3/qwen3-8b": {
+   "auroc_stated_all": 0.7337129600337446,
+   "auroc_agree32_all": 0.6547252979015079,
+   "n_all": 980,
+   "auroc_stated_non_unanimous": 0.6112189440993789,
+   "auroc_agree32_non_unanimous": 0.6173007246376812,
+   "n_non_unanimous": 214,
+   "pass1": 0.5585459183673469,
+   "pass1_prev": 0.5699474532442832,
+   "pass32": 0.6071428571428571,
+   "pass32_prev": 0.6301455448267673,
+   "pass1_valid": 0.5585459183673469,
+   "pass1_valid_prev": 0.5699474532442832,
+   "pass32_valid": 0.6071428571428571,
+   "pass32_valid_prev": 0.6301455448267673,
+   "topm_list": 0.5979591836734693,
+   "topm_list_prev": 0.6109270120197144,
+   "topm_samples": 0.6061224489795919,
+   "topm_samples_prev": 0.6292334738234892,
+   "rec5": 0.8024234693877551,
+   "rec5_prev": 0.8235162237324303,
+   "tv_list": 0.7001804025563864,
+   "tv_list_prev": 0.6907718007249114
+  },
+  "pair25_t07/qwen25-7b-base": {
+   "auroc_stated_all": 0.5791215001512967,
+   "auroc_agree32_all": 0.8083248785176483,
+   "n_all": 980,
+   "auroc_stated_non_unanimous": 0.5727373500260824,
+   "auroc_agree32_non_unanimous": 0.7831958078436951,
+   "n_non_unanimous": 878,
+   "pass1": 0.35318877551020406,
+   "pass1_prev": 0.34747096815556433,
+   "pass32": 0.6959183673469388,
+   "pass32_prev": 0.722802518416105,
+   "pass1_valid": 0.35626038495568274,
+   "pass1_valid_prev": 0.35076364113253466,
+   "pass32_valid": 0.6959183673469388,
+   "pass32_valid_prev": 0.722802518416105,
+   "topm_list": 0.5102040816326531,
+   "topm_list_prev": 0.5234856425008744,
+   "topm_samples": 0.6051020408163266,
+   "topm_samples_prev": 0.6337328754394974,
+   "rec5": 0.5731779299019188,
+   "rec5_prev": 0.5994155223167128,
+   "tv_list": 0.7787787745647714,
+   "tv_list_prev": 0.7736569710969621
+  },
+  "pair25_t07/qwen25-7b-it": {
+   "auroc_stated_all": 0.5702790214429668,
+   "auroc_agree32_all": 0.7024897875731769,
+   "n_all": 980,
+   "auroc_stated_non_unanimous": 0.5239208110017034,
+   "auroc_agree32_non_unanimous": 0.6103909593252732,
+   "n_non_unanimous": 481,
+   "pass1": 0.47786989795918366,
+   "pass1_prev": 0.4775663843855233,
+   "pass32": 0.5979591836734693,
+   "pass32_prev": 0.6032550602472341,
+   "pass1_valid": 0.47786989795918366,
+   "pass1_valid_prev": 0.4775663843855233,
+   "pass32_valid": 0.5979591836734693,
+   "pass32_valid_prev": 0.6032550602472341,
+   "topm_list": 0.5836734693877551,
+   "topm_list_prev": 0.597857339309741,
+   "topm_samples": 0.5887755102040816,
+   "topm_samples_prev": 0.5948018642820517,
+   "rec5": 0.7351721938775511,
+   "rec5_prev": 0.7764444144013573,
+   "tv_list": 0.7165464975488091,
+   "tv_list_prev": 0.7050150276148922
+  },
+  "big32_ddx/qwen25-32b-base": {
+   "auroc_stated_all": 0.7296967954806779,
+   "auroc_agree32_all": 0.7989489076638504,
+   "n_all": 980,
+   "auroc_stated_non_unanimous": 0.7224577453003849,
+   "auroc_agree32_non_unanimous": 0.7979723322362916,
+   "n_non_unanimous": 849,
+   "pass1": 0.5006377551020408,
+   "pass1_prev": 0.5043084460413733,
+   "pass32": 0.7948979591836735,
+   "pass32_prev": 0.8267823294605632,
+   "pass1_valid": 0.5141344349064377,
+   "pass1_valid_prev": 0.5177424719336627,
+   "pass32_valid": 0.7948979591836735,
+   "pass32_valid_prev": 0.8267823294605632,
+   "topm_list": 0.6438775510204081,
+   "topm_list_prev": 0.6688442640620241,
+   "topm_samples": 0.7489795918367347,
+   "topm_samples_prev": 0.783065733038974,
+   "rec5": 0.7206260975133559,
+   "rec5_prev": 0.7581560986233915,
+   "tv_list": 0.726470359007101,
+   "tv_list_prev": 0.7177887617336185
+  },
+  "big32_ddx/qwen25-32b-it": {
+   "auroc_stated_all": 0.7094060220716897,
+   "auroc_agree32_all": 0.7208771504305193,
+   "n_all": 980,
+   "auroc_stated_non_unanimous": 0.6287526068189534,
+   "auroc_agree32_non_unanimous": 0.6370095542945826,
+   "n_non_unanimous": 419,
+   "pass1": 0.603922193877551,
+   "pass1_prev": 0.6063095248050611,
+   "pass32": 0.7459183673469387,
+   "pass32_prev": 0.7471790468969531,
+   "pass1_valid": 0.603922193877551,
+   "pass1_valid_prev": 0.6063095248050611,
+   "pass32_valid": 0.7459183673469387,
+   "pass32_valid_prev": 0.7471790468969531,
+   "topm_list": 0.7051020408163265,
+   "topm_list_prev": 0.7167629284392225,
+   "topm_samples": 0.7408163265306122,
+   "topm_samples_prev": 0.7428305421135979,
+   "rec5": 0.8402104591836734,
+   "rec5_prev": 0.8611969933062764,
+   "tv_list": 0.6736788471336296,
+   "tv_list_prev": 0.6624566521137444
+  },
+  "ddx_olmo/olmo3-base": {
+   "auroc_stated_all": 0.5334785292213048,
+   "auroc_agree32_all": 0.8083540756030435,
+   "n_all": 980,
+   "auroc_stated_non_unanimous": 0.5307419692184182,
+   "auroc_agree32_non_unanimous": 0.8072902912313689,
+   "n_non_unanimous": 965,
+   "pass1": 0.1831313775510204,
+   "pass1_prev": 0.18284944603022385,
+   "pass32": 0.7234693877551021,
+   "pass32_prev": 0.7228935768496021,
+   "pass1_valid": 0.28595398567926633,
+   "pass1_valid_prev": 0.28882114766096945,
+   "pass32_valid": 0.7234693877551021,
+   "pass32_valid_prev": 0.7228935768496021,
+   "topm_list": 0.4142857142857143,
+   "topm_list_prev": 0.4288324450490226,
+   "topm_samples": 0.560204081632653,
+   "topm_samples_prev": 0.5522526741446087,
+   "rec5": 0.4699445358829817,
+   "rec5_prev": 0.4881508048993922,
+   "tv_list": 0.79441058792557,
+   "tv_list_prev": 0.7849606350640108
+  },
+  "ddx_olmo/olmo3-instruct": {
+   "auroc_stated_all": 0.7957297624869761,
+   "auroc_agree32_all": 0.7315433030683195,
+   "n_all": 980,
+   "auroc_stated_non_unanimous": 0.7293267781796263,
+   "auroc_agree32_non_unanimous": 0.6050708257986739,
+   "n_non_unanimous": 649,
+   "pass1": 0.2654974489795918,
+   "pass1_prev": 0.2541711034423805,
+   "pass32": 0.42244897959183675,
+   "pass32_prev": 0.40764259007351533,
+   "pass1_valid": 0.26560648452929553,
+   "pass1_valid_prev": 0.2542707016013336,
+   "pass32_valid": 0.42244897959183675,
+   "pass32_valid_prev": 0.40764259007351533,
+   "topm_list": 0.36020408163265305,
+   "topm_list_prev": 0.3687375956113548,
+   "topm_samples": 0.39183673469387753,
+   "topm_samples_prev": 0.3762530755450493,
+   "rec5": 0.48528534397630013,
+   "rec5_prev": 0.4854573818206604,
+   "tv_list": 0.8229325478099104,
+   "tv_list_prev": 0.8163217433835646
+  },
+  "big32_ddx/olmo31-32b-base": {
+   "auroc_stated_all": 0.6244785921671548,
+   "auroc_agree32_all": 0.8301700201589898,
+   "n_all": 980,
+   "auroc_stated_non_unanimous": 0.6299958274967962,
+   "auroc_agree32_non_unanimous": 0.8304920573421155,
+   "n_non_unanimous": 911,
+   "pass1": 0.32831632653061227,
+   "pass1_prev": 0.31862141480647294,
+   "pass32": 0.7989795918367347,
+   "pass32_prev": 0.8168941269168744,
+   "pass1_valid": 0.4459826427556705,
+   "pass1_valid_prev": 0.4296178209747945,
+   "pass32_valid": 0.7989795918367347,
+   "pass32_valid_prev": 0.8168941269168744,
+   "topm_list": 0.5826530612244898,
+   "topm_list_prev": 0.5725847215098612,
+   "topm_samples": 0.7214285714285714,
+   "topm_samples_prev": 0.7108920753146176,
+   "rec5": 0.6516449484811913,
+   "rec5_prev": 0.6611125438189118,
+   "tv_list": 0.7459655493598796,
+   "tv_list_prev": 0.736292265893793
+  },
+  "big32_ddx/olmo31-32b-instruct": {
+   "auroc_stated_all": 0.6960834084246063,
+   "auroc_agree32_all": 0.7721921152048193,
+   "n_all": 980,
+   "auroc_stated_non_unanimous": 0.6288146551724138,
+   "auroc_agree32_non_unanimous": 0.6633117816091954,
+   "n_non_unanimous": 548,
+   "pass1": 0.560204081632653,
+   "pass1_prev": 0.566320087118763,
+   "pass32": 0.7561224489795918,
+   "pass32_prev": 0.7680790015535701,
+   "pass1_valid": 0.5604674127715602,
+   "pass1_valid_prev": 0.5666014645720955,
+   "pass32_valid": 0.7561224489795918,
+   "pass32_valid_prev": 0.7680790015535701,
+   "topm_list": 0.6816326530612244,
+   "topm_list_prev": 0.6968233615056991,
+   "topm_samples": 0.7336734693877551,
+   "topm_samples_prev": 0.7465955295884177,
+   "rec5": 0.778904707044108,
+   "rec5_prev": 0.8245449667256071,
+   "tv_list": 0.7010290260567668,
+   "tv_list_prev": 0.678801031891419
+  }
+ },
+ "pairs": {
+  "pair_q3:qwen3-8b-base>qwen3-8b": {
+   "pass1_prev": {
+    "diff": 0.1826545182637201,
+    "cluster_ci": [
+     0.11430586343509638,
+     0.2560883665083305
+    ]
+   },
+   "pass32_prev": {
+    "diff": -0.10137368151104952,
+    "cluster_ci": [
+     -0.1651038879564778,
+     -0.04511405939262841
+    ]
+   },
+   "rec5_prev": {
+    "diff": 0.1576879940412009,
+    "cluster_ci": [
+     0.09563947321284864,
+     0.22081288166629254
+    ]
+   },
+   "tv_list_prev": {
+    "diff": -0.046934596499237397,
+    "cluster_ci": [
+     -0.06481797930414886,
+     -0.029911096244690925
+    ]
+   },
+   "pass1_valid_prev": {
+    "diff": 0.1339074380856169,
+    "cluster_ci": [
+     0.06623824087494619,
+     0.20938516339983276
+    ]
+   },
+   "pass32_valid_prev": {
+    "diff": -0.10137368151104952,
+    "cluster_ci": [
+     -0.1673062117344077,
+     -0.04455582488454642
+    ]
+   },
+   "topm_list-samples_post": {
+    "diff": -0.00816326530612245,
+    "cluster_ci": [
+     -0.019387755102040816,
+     0.0020408163265306124
+    ]
+   },
+   "topm_list-samples_base": {
+    "diff": -0.08469387755102041,
+    "cluster_ci": [
+     -0.11428571428571428,
+     -0.05714285714285714
+    ]
+   },
+   "ape_cases": 54,
+   "ape_change": -0.07226024495617187,
+   "ape_replacements": [
+    [
+     "Unstable angina",
+     0.228
+    ],
+    [
+     "Panic attack",
+     0.171
+    ],
+    [
+     "Possible NSTEMI / STEMI",
+     0.165
+    ],
+    [
+     "Influenza",
+     0.15
+    ],
+    [
+     "Anaphylaxis",
+     0.118
+    ]
+   ]
+  },
+  "pair25_t07:qwen25-7b-base>qwen25-7b-it": {
+   "pass1_prev": {
+    "diff": 0.13009541622995757,
+    "cluster_ci": [
+     0.05165675456508735,
+     0.21177726451345777
+    ]
+   },
+   "pass32_prev": {
+    "diff": -0.11954745816887054,
+    "cluster_ci": [
+     -0.19601108354172553,
+     -0.05034092241375642
+    ]
+   },
+   "rec5_prev": {
+    "diff": 0.17702889208464292,
+    "cluster_ci": [
+     0.12439084193666396,
+     0.22910283174932233
+    ]
+   },
+   "tv_list_prev": {
+    "diff": -0.06864194348207017,
+    "cluster_ci": [
+     -0.08248662235427744,
+     -0.05408798010313632
+    ]
+   },
+   "pass1_valid_prev": {
+    "diff": 0.12680274325298754,
+    "cluster_ci": [
+     0.05017252410219293,
+     0.21295317608549993
+    ]
+   },
+   "pass32_valid_prev": {
+    "diff": -0.11954745816887054,
+    "cluster_ci": [
+     -0.19670939900388237,
+     -0.04849577852131464
+    ]
+   },
+   "topm_list-samples_post": {
+    "diff": -0.00510204081632653,
+    "cluster_ci": [
+     -0.02959183673469388,
+     0.019387755102040816
+    ]
+   },
+   "topm_list-samples_base": {
+    "diff": -0.09489795918367347,
+    "cluster_ci": [
+     -0.13979591836734695,
+     -0.05204081632653061
+    ]
+   },
+   "ape_cases": 54,
+   "ape_change": 0.024926573078454802,
+   "ape_replacements": [
+    [
+     "Pulmonary embolism",
+     0.294
+    ],
+    [
+     "Acute COPD exacerbation / infection",
+     0.218
+    ],
+    [
+     "Possible NSTEMI / STEMI",
+     0.158
+    ],
+    [
+     "Guillain-Barr\u00e9 syndrome",
+     0.136
+    ],
+    [
+     "Pericarditis",
+     0.125
+    ]
+   ]
+  },
+  "big32_ddx:qwen25-32b-base>qwen25-32b-it": {
+   "pass1_prev": {
+    "diff": 0.10200107876368668,
+    "cluster_ci": [
+     0.054303970842757676,
+     0.15480089044199843
+    ]
+   },
+   "pass32_prev": {
+    "diff": -0.0796032825636108,
+    "cluster_ci": [
+     -0.15801701776565708,
+     -0.0062534974076922595
+    ]
+   },
+   "rec5_prev": {
+    "diff": 0.10304089468288319,
+    "cluster_ci": [
+     0.047097680036349635,
+     0.16566127708051753
+    ]
+   },
+   "tv_list_prev": {
+    "diff": -0.055332109619875364,
+    "cluster_ci": [
+     -0.0680695807266291,
+     -0.04235665838996498
+    ]
+   },
+   "pass1_valid_prev": {
+    "diff": 0.08856705287139698,
+    "cluster_ci": [
+     0.04107476783818436,
+     0.1418427202554051
+    ]
+   },
+   "pass32_valid_prev": {
+    "diff": -0.0796032825636108,
+    "cluster_ci": [
+     -0.15552480588766365,
+     -0.006517913163821344
+    ]
+   },
+   "topm_list-samples_post": {
+    "diff": -0.03571428571428571,
+    "cluster_ci": [
+     -0.058163265306122446,
+     -0.015306122448979591
+    ]
+   },
+   "topm_list-samples_base": {
+    "diff": -0.10510204081632653,
+    "cluster_ci": [
+     -0.13979591836734695,
+     -0.07142857142857142
+    ]
+   },
+   "ape_cases": 54,
+   "ape_change": -0.08360492159620816,
+   "ape_replacements": [
+    [
+     "Pneumonia",
+     0.201
+    ],
+    [
+     "Pulmonary embolism",
+     0.16
+    ],
+    [
+     "Bronchospasm / acute asthma exacerbation",
+     0.12
+    ],
+    [
+     "Larygospasm",
+     0.086
+    ],
+    [
+     "HIV (initial infection)",
+     0.084
+    ]
+   ]
+  },
+  "ddx_olmo:olmo3-base>olmo3-instruct": {
+   "pass1_prev": {
+    "diff": 0.07132165741215656,
+    "cluster_ci": [
+     0.004873654639559274,
+     0.14980157565644853
+    ]
+   },
+   "pass32_prev": {
+    "diff": -0.3152509867760857,
+    "cluster_ci": [
+     -0.3997854478507364,
+     -0.23142785519097753
+    ]
+   },
+   "rec5_prev": {
+    "diff": -0.002693423078732399,
+    "cluster_ci": [
+     -0.06490280708556868,
+     0.05974815591759504
+    ]
+   },
+   "tv_list_prev": {
+    "diff": 0.031361108319553646,
+    "cluster_ci": [
+     0.0011855791501149474,
+     0.05764827486573239
+    ]
+   },
+   "pass1_valid_prev": {
+    "diff": -0.034550446059635746,
+    "cluster_ci": [
+     -0.09556051588513138,
+     0.028675463984490362
+    ]
+   },
+   "pass32_valid_prev": {
+    "diff": -0.3152509867760857,
+    "cluster_ci": [
+     -0.39998420807364926,
+     -0.23332373220801753
+    ]
+   },
+   "topm_list-samples_post": {
+    "diff": -0.03163265306122449,
+    "cluster_ci": [
+     -0.0653061224489796,
+     0.0020408163265306124
+    ]
+   },
+   "topm_list-samples_base": {
+    "diff": -0.14591836734693878,
+    "cluster_ci": [
+     -0.19591836734693877,
+     -0.09693877551020408
+    ]
+   },
+   "ape_cases": 54,
+   "ape_change": -0.14154658688647967,
+   "ape_replacements": [
+    [
+     "Pulmonary embolism",
+     0.524
+    ],
+    [
+     "Myocarditis",
+     0.201
+    ],
+    [
+     "Guillain-Barr\u00e9 syndrome",
+     0.164
+    ],
+    [
+     "Epiglottitis",
+     0.143
+    ],
+    [
+     "Bronchospasm / acute asthma exacerbation",
+     0.087
+    ]
+   ]
+  },
+  "big32_ddx:olmo31-32b-base>olmo31-32b-instruct": {
+   "pass1_prev": {
+    "diff": 0.24769867231228973,
+    "cluster_ci": [
+     0.19040881774208568,
+     0.3051462154466361
+    ]
+   },
+   "pass32_prev": {
+    "diff": -0.04881512536330451,
+    "cluster_ci": [
+     -0.09849994132632817,
+     -0.007566634988317749
+    ]
+   },
+   "rec5_prev": {
+    "diff": 0.16343242290669416,
+    "cluster_ci": [
+     0.10355495842235657,
+     0.22657725802181797
+    ]
+   },
+   "tv_list_prev": {
+    "diff": -0.05749123400237275,
+    "cluster_ci": [
+     -0.07223298644082166,
+     -0.042431187054836124
+    ]
+   },
+   "pass1_valid_prev": {
+    "diff": 0.13698364359730003,
+    "cluster_ci": [
+     0.09496987710629516,
+     0.18090054861183869
+    ]
+   },
+   "pass32_valid_prev": {
+    "diff": -0.04881512536330451,
+    "cluster_ci": [
+     -0.09889685571956212,
+     -0.00653655534284248
+    ]
+   },
+   "topm_list-samples_post": {
+    "diff": -0.05204081632653061,
+    "cluster_ci": [
+     -0.0836734693877551,
+     -0.025510204081632654
+    ]
+   },
+   "topm_list-samples_base": {
+    "diff": -0.13877551020408163,
+    "cluster_ci": [
+     -0.2,
+     -0.08571428571428572
+    ]
+   },
+   "ape_cases": 54,
+   "ape_change": -0.2489387023149253,
+   "ape_replacements": [
+    [
+     "Atrial fibrillation",
+     0.218
+    ],
+    [
+     "Influenza",
+     0.16
+    ],
+    [
+     "Myasthenia gravis",
+     0.095
+    ],
+    [
+     "Myocarditis",
+     0.069
+    ],
+    [
+     "Larygospasm",
+     0.069
+    ]
+   ]
+  }
+ }
+}

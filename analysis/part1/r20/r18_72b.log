@@ -1,0 +1,45 @@
+Qwen3-8B zs qwen3-8b-base {"pass32": 0.7316326530612245, "shuffled": 0.061989795918367355}
+Qwen3-8B zs qwen3-8b {"pass32": 0.6071428571428571, "shuffled": 0.013367346938775511}
+Qwen3-8B fs qwen3-8b-base {"pass32": 0.8091836734693878, "shuffled": 0.1039795918367347}
+Qwen3-8B fs qwen3-8b {"pass32": 0.6387755102040816, "shuffled": 0.01086734693877551}
+Qwen3-8B rf qwen3-8b-base {"pass32": 0.7622448979591837, "shuffled": 0.075}
+Qwen3-8B rf qwen3-8b {"pass32": 0.6163265306122448, "shuffled": 0.01163265306122449}
+Qwen3-8B {"zs": [-12.4, -7.6], "fs": [-17.0, -7.7], "rf": [-14.6, -8.3], "best": [-17.0, -7.7]} {'qwen3-8b-base': 'fs', 'qwen3-8b': 'fs'}
+Qwen2.5-7B zs qwen25-7b-base {"pass32": 0.6948979591836735, "shuffled": 0.0876530612244898}
+Qwen2.5-7B zs qwen25-7b-it {"pass32": 0.5979591836734693, "shuffled": 0.026683673469387752}
+Qwen2.5-7B fs qwen25-7b-base {"pass32": 0.7612244897959184, "shuffled": 0.08387755102040818}
+Qwen2.5-7B fs qwen25-7b-it {"pass32": 0.5346938775510204, "shuffled": 0.02295918367346939}
+Qwen2.5-7B rf qwen25-7b-base {"pass32": 0.7234693877551021, "shuffled": 0.07765306122448978}
+Qwen2.5-7B rf qwen25-7b-it {"pass32": 0.5265306122448979, "shuffled": 0.022551020408163265}
+Qwen2.5-7B {"zs": [-9.7, -3.6], "fs": [-22.7, -16.6], "rf": [-19.7, -14.2], "best": [-16.3, -10.6]} {'qwen25-7b-base': 'fs', 'qwen25-7b-it': 'zs'}
+Qwen2.5-32B zs qwen25-32b-base {"pass32": 0.7948979591836735, "shuffled": 0.06244897959183675}
+Qwen2.5-32B zs qwen25-32b-it {"pass32": 0.7459183673469387, "shuffled": 0.020765306122448982}
+Qwen2.5-32B fs qwen25-32b-base {"pass32": 0.8959183673469387, "shuffled": 0.052908163265306125}
+Qwen2.5-32B fs qwen25-32b-it {"pass32": 0.7438775510204082, "shuffled": 0.013826530612244899}
+Qwen2.5-32B rf qwen25-32b-base {"pass32": 0.8846938775510204, "shuffled": 0.049693877551020414}
+Qwen2.5-32B rf qwen25-32b-it {"pass32": 0.7397959183673469, "shuffled": 0.013163265306122449}
+Qwen2.5-32B {"zs": [-4.9, -0.7], "fs": [-15.2, -11.3], "rf": [-14.5, -10.8], "best": [-15.0, -11.8]} {'qwen25-32b-base': 'fs', 'qwen25-32b-it': 'zs'}
+OLMo 3 7B zs olmo3-base {"pass32": 0.7051020408163265, "shuffled": 0.08632653061224489}
+OLMo 3 7B zs olmo3-instruct {"pass32": 0.42244897959183675, "shuffled": 0.04071428571428572}
+OLMo 3 7B fs olmo3-base {"pass32": 0.8571428571428571, "shuffled": 0.16311224489795917}
+OLMo 3 7B fs olmo3-instruct {"pass32": 0.5581632653061225, "shuffled": 0.04051020408163265}
+OLMo 3 7B rf olmo3-base {"pass32": 0.8551020408163266, "shuffled": 0.18586734693877552}
+OLMo 3 7B rf olmo3-instruct {"pass32": 0.5581632653061225, "shuffled": 0.03714285714285714}
+OLMo 3 7B {"zs": [-28.3, -23.7], "fs": [-29.9, -17.6], "rf": [-29.7, -14.8], "best": [-29.9, -17.6]} {'olmo3-base': 'fs', 'olmo3-instruct': 'fs'}
+OLMo 3.1 32B zs olmo31-32b-base {"pass32": 0.7959183673469388, "shuffled": 0.07479591836734693}
+OLMo 3.1 32B zs olmo31-32b-instruct {"pass32": 0.7561224489795918, "shuffled": 0.03086734693877551}
+OLMo 3.1 32B fs olmo31-32b-base {"pass32": 0.8877551020408163, "shuffled": 0.08653061224489797}
+OLMo 3.1 32B fs olmo31-32b-instruct {"pass32": 0.6969387755102041, "shuffled": 0.021224489795918365}
+OLMo 3.1 32B rf olmo31-32b-base {"pass32": 0.8673469387755102, "shuffled": 0.09479591836734695}
+OLMo 3.1 32B rf olmo31-32b-instruct {"pass32": 0.6928571428571428, "shuffled": 0.020612244897959188}
+OLMo 3.1 32B {"zs": [-4.0, 0.4], "fs": [-19.1, -12.6], "rf": [-17.4, -10.0], "best": [-13.2, -7.6]} {'olmo31-32b-base': 'fs', 'olmo31-32b-instruct': 'zs'}
+Mistral-7B fs mistral7b-base {"pass32": 0.7908163265306123, "shuffled": 0.08795918367346939}
+Mistral-7B fs mistral7b-it {"pass32": 0.6459183673469387, "shuffled": 0.015510204081632652}
+Mistral-7B rf mistral7b-base {"pass32": 0.7857142857142857, "shuffled": 0.09275510204081633}
+Mistral-7B rf mistral7b-it {"pass32": 0.6591836734693878, "shuffled": 0.015}
+Mistral-7B {"fs": [-14.5, -7.2], "rf": [-12.7, -4.9], "best": [-13.2, -5.9]} {'mistral7b-base': 'fs', 'mistral7b-it': 'rf'}
+Qwen2.5-72B zs qwen25-72b-base {"pass32": 0.7551020408163265, "shuffled": 0.047193877551020405}
+Qwen2.5-72B zs qwen25-72b-it {"pass32": 0.7306122448979592, "shuffled": 0.013928571428571429}
+Qwen2.5-72B fs qwen25-72b-base {"pass32": 0.8795918367346939, "shuffled": 0.045306122448979594}
+Qwen2.5-72B fs qwen25-72b-it {"pass32": 0.7561224489795918, "shuffled": 0.009948979591836734}
+Qwen2.5-72B {"zs": [-2.4, 0.9], "fs": [-12.3, -8.8], "best": [-12.3, -8.8]} {'qwen25-72b-base': 'fs', 'qwen25-72b-it': 'fs'}
